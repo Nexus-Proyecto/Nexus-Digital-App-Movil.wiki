@@ -21,14 +21,16 @@ Durante este Sprint se contempla la preparación de la estructura del proyecto A
 También se contempla la revisión del backend existente para determinar si es necesario realizar modificaciones en el modelo relacional, script de base de datos o APIs desarrolladas previamente.
 
 ### Historias de Usuario seleccionadas:
-#US01 – Registrarse
-#US02 – Iniciar sesión
-#US03 – Visualizar catálogo
-#US04 – Visualizar detalle de producto
-#US05 – Consultar perfil
-#US06 – Cerrar sesión
-#US07 – Comunicación con el backend
-#US08 – Navegar entre las Activities
+
+* #US01 – Registrarse
+* #US02 – Iniciar sesión
+* #US03 – Visualizar catálogo
+* #US04 – Visualizar detalle de producto
+* #US05 – Consultar perfil
+* #US06 – Cerrar sesión
+* #US07 – Comunicación con el backend
+* #US08 – Navegar entre las Activities
+
 
 Las historias se distribuyen entre los integrantes de acuerdo con las Activities asignadas.
 
