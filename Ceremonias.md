@@ -56,7 +56,7 @@ Las historias se distribuyen entre los integrantes de acuerdo con las Activities
 *Realizar la integración de los trabajos en develop antes de llevar una versión estable a main.
 
 #### Evidencia:
-[Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
+
 
 
 ## Daily Scrum
@@ -103,4 +103,4 @@ Fue necesario coordinar la distribución de Activities, historias de usuario y t
 Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener la comunicación del equipo para coordinar la integración de los avances en develop.
 
 #### Evidencia:
-[Vamos agregar enlace o captura.]
+[Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
