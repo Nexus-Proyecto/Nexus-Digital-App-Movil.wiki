@@ -1,4 +1,4 @@
-### Ceremonias Sprint 1
+## Ceremonias Sprint 1
 
 ### Detalle de las ceremonias
 ## Sprint Planning
