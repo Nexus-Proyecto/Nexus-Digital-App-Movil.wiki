@@ -56,7 +56,7 @@ Las historias se distribuyen entre los integrantes de acuerdo con las Activities
 *Realizar la integración de los trabajos en develop antes de llevar una versión estable a main.
 
 ### Evidencia:
-* Captura de pantalla de Meet(https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
+[Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
 
 ## Daily Scrum
 
@@ -85,7 +85,7 @@ Las historias se distribuyen entre los integrantes de acuerdo con las Activities
 
 * Completar las Activities asignadas a cada integrante.
 * Completar la navegación entre las diferentes pantallas.
-*Incorporar y verificar la pantalla de contacto.
+* Incorporar y verificar la pantalla de contacto.
 * Completar los casos de prueba y sus evidencias.
 * Finalizar la revisión de los requerimientos y documentación.
 * Integrar los trabajos de los integrantes en develop.
