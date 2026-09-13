@@ -100,5 +100,6 @@ Fue necesario coordinar la distribución de Activities, historias de usuario y t
 
 ### Acuerdos:
 Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener la comunicación del equipo para coordinar la integración de los avances en develop.
-Evidencia:
+
+### Evidencia:
 [Vamos agregar enlace o captura.]
