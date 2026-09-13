@@ -20,7 +20,7 @@ Durante este Sprint se contempla la preparación de la estructura del proyecto A
 
 También se contempla la revisión del backend existente para determinar si es necesario realizar modificaciones en el modelo relacional, script de base de datos o APIs desarrolladas previamente.
 
-### Historias de Usuario seleccionadas:
+#### Historias de Usuario seleccionadas:
 
 * #US01 – Registrarse
 * #US02 – Iniciar sesión
