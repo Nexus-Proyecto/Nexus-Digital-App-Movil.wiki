@@ -1,3 +1,3 @@
 ## Evidencia N°2
 ### Plan de seguridad del Proyecto Integrador
-Documentacion(https://docs.google.com/document/d/1UYf2BZ5IDyJDw9Xv7mvRudS_NAmflRAv/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true)
+[Docuemntación Ciberseguridad](https://docs.google.com/document/d/1UYf2BZ5IDyJDw9Xv7mvRudS_NAmflRAv/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true)
