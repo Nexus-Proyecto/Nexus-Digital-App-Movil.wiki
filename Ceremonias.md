@@ -5,8 +5,8 @@
 * Fecha: 07/09/2026
 
 #### Participantes:
-* Griselda Leonor Aguirre (Product Owner/ Developer)
-* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Griselda Leonor Aguirre (Scrum Master/ Developer)
+* Juan Ignacio Alonso (Product Owner/ Developer)
 * Yohana Eugenia Grosso (Developer)
 * Maria Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
@@ -57,8 +57,8 @@ Las historias se distribuyen entre los integrantes de acuerdo con las Activities
 *Realizar la integración de los trabajos en develop antes de llevar una versión estable a main.
 
 #### Evidencia:
-## Pantallas / Activities
 
+## Pantallas / Activities
 
 La aplicación estará organizada inicialmente en las siguientes pantallas principales:
 
@@ -83,8 +83,8 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 #### Fecha: 08/09/2026
 
 #### Participantes:
-* Griselda Leonor Aguirre (Product Owner/ Developer)
-* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Griselda Leonor Aguirre (Scrum Master/ Developer)
+* Juan Ignacio Alonso (Product Owner/ Developer)
 * Yohana Eugenia Grosso (Developer)
 * Maria Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
@@ -96,10 +96,9 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 * Se crearon y organizaron las ramas de trabajo del proyecto.
 * Se incorporó la configuración base de Android Studio al repositorio definitivo.
 * Se creó la estructura inicial para trabajar con las Activities asignadas.
-* Se comenzaron a definir las historias de usuario, tareas y casos de prueba.
+* Se comenzaron a definir las historias de usuario y tareas.
 * Se avanzó en la documentación del IEEE830 y de la Wiki.
 * Se revisó el backend existente para determinar si requiere modificaciones para la aplicación móvil.
-* Se comenzó a trabajar en la Activity de detalle de producto correspondiente a Griselda.
 
 #### Trabajo pendiente:
 
@@ -113,33 +112,35 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 
 #### Impedimentos:
 
-Se presentaron dificultades relacionadas con la organización inicial del repositorio y la adaptación de la estructura de Android Studio al nuevo proyecto.
-Fue necesario coordinar la distribución de Activities, historias de usuario y tareas entre los integrantes.
-[Agreguen acá impedimentos que indiquen los compañeros.]
-[Si no hubo ponemos: "No se presentaron otros impedimentos."]
+* Se presentaron dificultades relacionadas con la organización inicial del repositorio y la adaptación de la estructura de Android Studio al nuevo proyecto.
+* Fue necesario coordinar la distribución de Activities, historias de usuario y tareas entre los integrantes.
 
 #### Acuerdos:
+
 Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener la comunicación del equipo para coordinar la integración de los avances en develop.
 
 #### Evidencia:
+
 [Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
 
 
 ***
+
 
 ## Sprint Review
 
 #### Fecha:
 
 #### Participantes: 
-* Griselda Leonor Aguirre (Product Owner/ Developer)
-* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Griselda Leonor Aguirre (Scrum Master/ Developer)
+* Juan Ignacio Alonso (Product Owner/ Developer) 
 * Yohana Eugenia Grosso (Developer)
 * Maria Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
 * Laura Molina (Developer)
 
 #### Trabajo presentado:
+
 * Estructura base del proyecto Android de Nexus Digital – Aplicación Móvil.
 * Organización de las ramas del repositorio.
 * Activities correspondientes a las funcionalidades asignadas.
@@ -179,8 +180,8 @@ Evidencia:
 #### Fecha:
 
 #### Participantes:
-* Griselda Leonor Aguirre (Product Owner/ Developer)
-* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Griselda Leonor Aguirre (Scrum Master/ Developer)
+* Juan Ignacio Alonso (Product Owner/ Developer)
 * Yohana Eugenia Grosso (Developer)
 * Maria Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
@@ -192,7 +193,6 @@ Evidencia:
 * Se avanzó en la documentación del proyecto.
 * Se comenzó a trabajar de manera coordinada mediante GitHub Issues, Projects y Wiki.
 * Se logró reutilizar la estructura existente del proyecto Android como base para el nuevo repositorio.
-* Se realizó una revisión del backend existente antes de modificarlo, evitando cambios innecesarios.
 
 #### ¿Qué dificultades tuvimos?
 * Coordinación de las tareas y responsabilidades entre los integrantes.
@@ -205,7 +205,6 @@ Evidencia:
 * Realizar commits frecuentes y claros.
 * Coordinar previamente las integraciones hacia develop.
 * Mantener actualizada la documentación a medida que se realizan los cambios.
-* Definir con mayor anticipación las dependencias entre las Activities.
 
 #### Acuerdos para el próximo Sprint:
 * Continuar trabajando mediante ramas individuales y realizar las integraciones en develop.
@@ -219,8 +218,3 @@ Evidencia:
 [Agregar enlace o captura.]
 
 
-***
-
-***
-
-***
