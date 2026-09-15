@@ -104,3 +104,93 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 
 #### Evidencia:
 [Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
+
+
+## Sprint Review
+
+#### Fecha:
+
+#### Participantes: 
+* Griselda Leonor Aguirre (Product Owner/ Developer)
+* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Yohana Eugenia Grosso (Developer)
+* Maria Soledad Scarlata (Developer)
+* Augusto Andrés Raffaeli (Developer)
+* Laura Molina (Developer)
+
+#### Trabajo presentado:
+* Estructura base del proyecto Android de Nexus Digital – Aplicación Móvil.
+* Organización de las ramas del repositorio.
+* Activities correspondientes a las funcionalidades asignadas.
+* Navegación entre las distintas Activities.
+* Pantalla de detalle de producto.
+* Pantalla de contacto.
+* Avances de la documentación IEEE830 y Wiki.
+
+#### Plan inicial de pruebas y casos de prueba.
+
+#### Historias de Usuario revisadas:
+
+#US01 – Registrarse
+#US02 – Iniciar sesión
+#US03 – Visualizar catálogo
+#US04 – Visualizar detalle de producto
+#US05 – Consultar perfil
+#US06 – Cerrar sesión
+#US07 – Comunicación con el backend (proximo sprint)
+#US08 – Navegar entre las Activities
+
+#### Observaciones / feedback:
+[Completar con las observaciones realizadas por el equipo, docente o Scrum Master durante la revisión.]
+Se deberá verificar especialmente que la navegación entre Activities sea correcta, que cada pantalla corresponda con los requerimientos definidos y que el trabajo presentado coincida con el alcance establecido para el Sprint 1.
+
+#### Resultado:
+[Completar según la revisión.]
+Las funcionalidades que no hayan sido finalizadas podrán continuar en el siguiente Sprint, registrándose las tareas pendientes correspondientes.
+Evidencia:
+[Agregar enlace o captura.]
+
+## Sprint Retrospective
+
+#### Fecha:
+
+#### Participantes:
+* Griselda Leonor Aguirre (Product Owner/ Developer)
+* Juan Ignacio Alonso (Scrum Master/ Developer)
+* Yohana Eugenia Grosso (Developer)
+* Maria Soledad Scarlata (Developer)
+* Augusto Andrés Raffaeli (Developer)
+* Laura Molina (Developer)
+
+#### ¿Qué salió bien?
+* Se logró organizar el repositorio y establecer una estructura de trabajo mediante ramas.
+* Se distribuyeron las Activities y responsabilidades entre los integrantes.
+* Se avanzó en la documentación del proyecto.
+* Se comenzó a trabajar de manera coordinada mediante GitHub Issues, Projects y Wiki.
+* Se logró reutilizar la estructura existente del proyecto Android como base para el nuevo repositorio.
+* Se realizó una revisión del backend existente antes de modificarlo, evitando cambios innecesarios.
+
+#### ¿Qué dificultades tuvimos?
+* Coordinación de las tareas y responsabilidades entre los integrantes.
+* Adaptación de la estructura del proyecto Android al nuevo repositorio.
+* Necesidad de mantener sincronizados el código, la documentación y las tareas de GitHub.
+
+### ¿Qué podemos mejorar?
+* Mejorar la comunicación y coordinación entre los integrantes.
+* Mantener actualizados los Issues y el tablero Kanban.
+* Realizar commits frecuentes y claros.
+* Coordinar previamente las integraciones hacia develop.
+* Mantener actualizada la documentación a medida que se realizan los cambios.
+* Definir con mayor anticipación las dependencias entre las Activities.
+
+#### Acuerdos para el próximo Sprint:
+* Continuar trabajando mediante ramas individuales y realizar las integraciones en develop.
+* Completar las tareas pendientes del Sprint anterior.
+* Realizar pruebas sobre las funcionalidades desarrolladas.
+* Registrar los casos de prueba y evidencias en la Wiki.
+* Revisar los avances del backend y realizar modificaciones únicamente si fueran necesarias para los requerimientos de la aplicación móvil.
+* Mantener actualizados el IEEE830, GitHub Project, Issues y Wiki.
+ 
+Evidencia:
+[Agregar enlace o captura.]
+
