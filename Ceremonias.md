@@ -34,21 +34,6 @@ También se contempla la revisión del backend existente para determinar si es n
 
 Las historias se distribuyen entre los integrantes de acuerdo con las Activities asignadas.
 
-## Pantallas / Activities
-
-
-La aplicación estará organizada inicialmente en las siguientes pantallas principales:
-
-
-|Integrante | Pantalla / Activity    | Clase Java              | Layout XML              | Responsabilidad                                                     
-| ---------- | ---------------------- | ----------------------- | ----------------------- | ------------------------------------------------------------------- |
-| Laura Molina     | Splash / Bienvenida    | `SplashActivity.java`   | `activity_splash.xml`   | Pantalla inicial y validación de sesión.                            |
-| Soledad Scarlata      | Login                  | `LoginActivity.java`    | `activity_login.xml`    | Autenticación del usuario mediante la API.                          |
-| Juan Alonso    | Registro               | `RegisterActivity.java` | `activity_register.xml` | Registro de nuevos usuarios mediante la API.                        |
-| Yohana Grosso     | Catálogo / Inicio      | `HomeActivity.java`     | `activity_home.xml`     | Visualización del catálogo de productos.                            |
-| Griselda Aguirre       | Detalle del producto   | `DetailActivity.java`   | `activity_detail.xml`   | Visualización de la información completa del producto seleccionado. |
-| Andrés Raffaelli   | Perfil / Configuración | `ProfileActivity.java`  | `activity_profile.xml`  | Visualización de los datos del usuario y cierre de sesión.          |
-
 
 #### Tareas seleccionadas:
 * Configurar la estructura base del proyecto Android.
@@ -72,6 +57,24 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 *Realizar la integración de los trabajos en develop antes de llevar una versión estable a main.
 
 #### Evidencia:
+## Pantallas / Activities
+
+
+La aplicación estará organizada inicialmente en las siguientes pantallas principales:
+
+
+|Integrante | Pantalla / Activity    | Clase Java              | Layout XML              | Responsabilidad                                                     
+| ---------- | ---------------------- | ----------------------- | ----------------------- | ------------------------------------------------------------------- |
+| Laura Molina     | Splash / Bienvenida    | `SplashActivity.java`   | `activity_splash.xml`   | Pantalla inicial y validación de sesión.                            |
+| Soledad Scarlata      | Login                  | `LoginActivity.java`    | `activity_login.xml`    | Autenticación del usuario mediante la API.                          |
+| Juan Alonso    | Registro               | `RegisterActivity.java` | `activity_register.xml` | Registro de nuevos usuarios mediante la API.                        |
+| Yohana Grosso     | Catálogo / Inicio      | `HomeActivity.java`     | `activity_home.xml`     | Visualización del catálogo de productos.                            |
+| Griselda Aguirre       | Detalle del producto   | `DetailActivity.java`   | `activity_detail.xml`   | Visualización de la información completa del producto seleccionado. |
+| Andrés Raffaelli   | Perfil / Configuración | `ProfileActivity.java`  | `activity_profile.xml`  | Visualización de los datos del usuario y cierre de sesión.          |
+
+
+***
+
 
 
 
@@ -122,6 +125,8 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 [Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
 
 
+***
+
 ## Sprint Review
 
 #### Fecha:
@@ -165,6 +170,9 @@ Se deberá verificar especialmente que la navegación entre Activities sea corre
 Las funcionalidades que no hayan sido finalizadas podrán continuar en el siguiente Sprint, registrándose las tareas pendientes correspondientes.
 Evidencia:
 [Agregar enlace o captura.]
+
+
+***
 
 ## Sprint Retrospective
 
@@ -210,3 +218,9 @@ Evidencia:
 Evidencia:
 [Agregar enlace o captura.]
 
+
+***
+
+***
+
+***
