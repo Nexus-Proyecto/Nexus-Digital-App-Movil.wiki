@@ -22,17 +22,33 @@ También se contempla la revisión del backend existente para determinar si es n
 
 ##### Historias de Usuario seleccionadas:
 
-* #US01 – Registrarse
-* #US02 – Iniciar sesión
-* #US03 – Visualizar catálogo
-* #US04 – Visualizar detalle de producto
-* #US05 – Consultar perfil
-* #US06 – Cerrar sesión
-* #US07 – Comunicación con el backend
-* #US08 – Navegar entre las Activities
+* US01 – Registrarse 
+* US02 – Iniciar sesión
+* US03 – Visualizar catálogo
+* US04 – Consultar detalle de producto
+* US05 – Acceder al perfil
+* US06 – Cerrar sesión
+* US07 – Navegar entre las pantallas
+* US08 – Pantalla de contacto
 
 
 Las historias se distribuyen entre los integrantes de acuerdo con las Activities asignadas.
+
+## Pantallas / Activities
+
+
+La aplicación estará organizada inicialmente en las siguientes pantallas principales:
+
+
+| Integrante | Pantalla / Activity    | Clase Java              | Layout XML              | Responsabilidad                                                     |#
+| ---------- | ---------------------- | ----------------------- | ----------------------- | ------------------------------------------------------------------- |
+| Laura Molina     | Splash / Bienvenida    | `SplashActivity.java`   | `activity_splash.xml`   | Pantalla inicial y validación de sesión.                            |
+| Soledad Scarlata      | Login                  | `LoginActivity.java`    | `activity_login.xml`    | Autenticación del usuario mediante la API.                          |
+| Juan Alonso    | Registro               | `RegisterActivity.java` | `activity_register.xml` | Registro de nuevos usuarios mediante la API.                        |
+| Yohana Grosso     | Catálogo / Inicio      | `HomeActivity.java`     | `activity_home.xml`     | Visualización del catálogo de productos.                            |
+| Griselda Aguirre       | Detalle del producto   | `DetailActivity.java`   | `activity_detail.xml`   | Visualización de la información completa del producto seleccionado. |
+| Andrés Raffaelli   | Perfil / Configuración | `ProfileActivity.java`  | `activity_profile.xml`  | Visualización de los datos del usuario y cierre de sesión.          |
+
 
 #### Tareas seleccionadas:
 * Configurar la estructura base del proyecto Android.
