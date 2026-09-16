@@ -154,14 +154,14 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 
 #### Historias de Usuario revisadas:
 
-#US01 – Registrarse
-#US02 – Iniciar sesión
-#US03 – Visualizar catálogo
-#US04 – Visualizar detalle de producto
-#US05 – Consultar perfil
-#US06 – Cerrar sesión
-#US07 – Comunicación con el backend (proximo sprint)
-#US08 – Navegar entre las Activities
+# US01 – Registrarse
+# US02 – Iniciar sesión
+# US03 – Visualizar catálogo
+# US04 – Visualizar detalle de producto
+# US05 – Consultar perfil
+# US06 – Cerrar sesión
+# US07 – Comunicación con el backend (proximo sprint)
+# US08 – Navegar entre las Activities
 
 #### Observaciones / feedback:
 [Completar con las observaciones realizadas por el equipo, docente o Scrum Master durante la revisión.]
