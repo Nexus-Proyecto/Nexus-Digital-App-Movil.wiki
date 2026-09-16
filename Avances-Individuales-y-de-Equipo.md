@@ -1,4 +1,4 @@
-En esta sección se registran los avances, aportes y tareas realizadas por cada integrante del equipo durante el Sprint 1 del proyecto Nexus Digital.
+### En esta sección se registran los avances, aportes y tareas realizadas por cada integrante del equipo durante el Sprint 1 del proyecto Nexus Digital.
 
 ### Daily Scrum - Griselda Aguirre
 
