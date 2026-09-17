@@ -5,7 +5,7 @@
 
 ## Reuniones
 
-- Reunión de equipo: 08/09/26
+- Reunión de equipo: 08/09/26 (podemos agregar de que se hablo)
 - Reunión de equipo: 16/09/26
 - Reunión de equipo:
 
