@@ -106,16 +106,16 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 09/09   |                 |  |  |
-| 10/09    |                 |                |  |
-| 11/09    |                 |                |  |
-| 12/09    |                 |                |  |
-| 13/09    |                 |                |  |
-| 14/09    |                 |                |  |
-| 15/09    |                 |                |  |
+| 09/09   |   Hicimos un meet para quedar de acuerdo como vamos a realizar este sprint              |La scrum master nos cargo los documentos detellando los pasos que nos tocaban a cada uno  | ninguno |
+| 10/09    | Empece a realizar lo de Cisco                |  calculando los pasos a seguir              | ninguno |
+| 11/09    | cree la rama                 |  viendo lo de ciberseguridad              | ninguno |
+| 12/09    | comence el login/actualizaciones                | probando como funcionaba               | ninguno |
+| 13/09    |  segui realizando Cisco               |   Empece con lo de testing             | ninguno |
+| 14/09    |  Hice mi issues               | verificando que todo este bien               | ninguno |
+| 15/09    |   subi mi parte del README              |  puliendo detalles              | solucionado |
 | 16/09    |  |                |  |
 | 17/09    |  |  |  |
-| 18/09    |  |  |  |
+| 18/09    |Empece con lo de planning pocker la evidencia 5  | a esperar lo de las estimaciones con mis compañeros | ninguno |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
 | 21/09    |  |  | |
