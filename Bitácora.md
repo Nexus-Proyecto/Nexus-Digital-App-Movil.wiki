@@ -10,7 +10,7 @@
 - Reunión de equipo:
 
 ## Documentación de trabajo
-
+ * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
 - Documento colaborativo → [Enlace]
 - Testing → [Enlace]
 - Ciberseguridad → [Enlace]
