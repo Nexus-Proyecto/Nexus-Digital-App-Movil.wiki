@@ -12,7 +12,7 @@
 | 14/09    |Continué trabajando sobre el proyecto Android y revisé la estructura necesaria para DetailActivity.                 |  Avanzar con la implementación de la pantalla de detalle y su layout.               |Ninguno
 | 15/09    |   Revisé la documentación del proyecto y coordiné con el equipo cuestiones relacionadas con GitHub y la organización del Sprint.              |   Revisar las tareas de Sprint 1, la Wiki y la navegación definida para las Activities.             |Se presentaron dudas sobre la organización de la navegación.  |
 | 16/09    | Trabajé en la organización de las Issues, el checklist del Sprint y la documentación de avances individuales y de equipo. |Revisar el IEEE 830 y contrastar el diagrama de navegación con las Activities implementadas.                |Ninguno  |
-| 17/09    |  |  |  |
+| 17/09    | Revise nuevamente el IEEE830 para ver la navegacion. |  | Ninguno nnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm |
 | 18/09   |  |  |  |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
