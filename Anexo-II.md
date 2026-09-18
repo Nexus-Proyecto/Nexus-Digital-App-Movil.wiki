@@ -47,7 +47,6 @@ Pantalla donde el usuario puede consultar su información personal.
 * Pantalla destinada a mostrar la información de contacto de Nexus Digital.
 
 [Activity: ContactActivity](https://drive.google.com/file/d/1K-zBQJaCyZdmYZ_n7ENR6KwCu-JVijKE/view?usp=drive_link)
-[Agregar captura]
 
 
 #### Video de navegabilidad
