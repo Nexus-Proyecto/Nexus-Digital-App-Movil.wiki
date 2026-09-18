@@ -1,9 +1,8 @@
 #### En esta sección se presentan las evidencias correspondientes a la aplicación móvil Nexus Digital, desarrollada durante el Sprint 1.
 
-#### Capturas de las Activities
-* Capturas de las principales Activities desarrolladas durante el Sprint 1.
+#### Capturas de las Activities desarrolladas durante el Sprint 1.
 
-**Splash / Pantalla de bienvenida**
+****Splash / Pantalla de bienvenida****
 * Pantalla inicial que se muestra al ingresar a la aplicación.
 
 [Activity: SplashActivity](https://drive.google.com/file/d/1cvF_SyRToq55rx-42MeniwLb08bVfxSU/view?usp=drive_link)
