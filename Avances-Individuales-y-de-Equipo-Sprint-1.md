@@ -13,7 +13,7 @@
 | 15/09    |   Revisé la documentación del proyecto y coordiné con el equipo cuestiones relacionadas con GitHub y la organización del Sprint.              |   Revisar las tareas de Sprint 1, la Wiki y la navegación definida para las Activities. Entrega de la Evidencia 2            |Se presentaron dudas sobre la organización de la navegación.  |
 | 16/09    |- |     -          | - |
 | 17/09    | - | Trabajé en la Issue de Planning Poker, revisando las 9 Historias de Usuario y preparando mis estimaciones individuales según la escala de Fibonacci. También avancé en las páginas de la Wiki que faltaban y en la organización de la documentación del Sprint 1. | Ninguno|
-| 18/09   | Trabajé en la revisión de la documentación, las Issues y las páginas de la Wiki para verificar que la información esté completa y organizada | Continuar con la preparación del Anexo II, las capturas y el video de navegabilidad, además de revisar las evidencias necesarias para el cierre del Sprint 1. | Ninguno |
+| 18/09   | Trabajé en la revisión de la documentación, las Issues y las páginas de la Wiki para verificar que la información esté completa y organizada | Continuar con la preparación del Anexo II, las capturas y revisar las evidencias necesarias para el cierre del Sprint 1. | Ninguno |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
 | 21/09    |  |  | |
