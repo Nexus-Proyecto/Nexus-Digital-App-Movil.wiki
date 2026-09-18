@@ -9,6 +9,7 @@
 - Reunión de equipo:
 
 ## Documentación
+
 * Documentos colaborativos: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
 * https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
@@ -25,4 +26,3 @@
 *
 *
 *
-## Documentación
