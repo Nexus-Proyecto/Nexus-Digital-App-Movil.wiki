@@ -1,6 +1,5 @@
 #### Aquí se recopilan las anotaciones, reuniones, acuerdos, decisiones, avances, evidencias y documentos colaborativos generados durante el desarrollo del Sprint 1.
 
-#### Esta bitácora permite realizar un seguimiento del proceso de trabajo y dejar registro de las actividades y aportes realizados.
 
 
 ## Reuniones
@@ -9,22 +8,21 @@
 - Reunión de equipo: 16/09/26
 - Reunión de equipo:
 
-## Documentación de trabajo
- * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
-- Documento colaborativo → [Enlace]
-- Testing → [Enlace]
-- Ciberseguridad → [Enlace]
+## Documentación
+* Documentos colaborativos: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
-## Decisiones técnicas
--
--
--
--
-
+*
 
 ## Evidencias
 
-- Capturas
-- Videos
-- PR
-- Issues
+* Capturas
+* Videos
+* PR
+* ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
+- Documento colaborativo → [Enlace]
+
+## Decisiones técnicas
+*
+*
+*
+## Documentación
