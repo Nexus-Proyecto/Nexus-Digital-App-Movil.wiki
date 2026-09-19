@@ -108,12 +108,9 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 
 #### Trabajo pendiente:
 
-* Completar las Activities asignadas a cada integrante.
 * Completar la navegación entre las diferentes pantallas.
-* Incorporar y verificar la pantalla de contacto.
 * Completar los casos de prueba y sus evidencias.
 * Finalizar la revisión de los requerimientos y documentación.
-* Integrar los trabajos de los integrantes en develop.
 * Realizar las pruebas correspondientes.
 
 #### Impedimentos:
@@ -127,7 +124,7 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 
 #### Evidencia:
 
-[Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=sharing)
+[Captura de pantalla de Meet](https://drive.google.com/file/d/1xvP0EvppSrVKceI0n0iKKH2-OxsMP7d8/view?usp=drive_link)
 
 
 ***
@@ -157,9 +154,9 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 * Pantalla de contacto.
 * Avances de la documentación IEEE830 y Wiki.
 
-#### Plan inicial de pruebas y casos de prueba.
+###  Plan inicial de pruebas y casos de prueba.
 
-#### Historias de Usuario revisadas:
+###  Historias de Usuario revisadas:
 
 * US01 – Registrarse
 * US02 – Iniciar sesión
@@ -170,15 +167,14 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 * US07 – Comunicación con el backend (proximo sprint)
 * US08 – Navegar entre las Activities
 
-#### Observaciones / feedback:
-[Completar con las observaciones realizadas por el equipo, docente o Scrum Master durante la revisión.]
-Se deberá verificar especialmente que la navegación entre Activities sea correcta, que cada pantalla corresponda con los requerimientos definidos y que el trabajo presentado coincida con el alcance establecido para el Sprint 1.
+### Objetivos y Entregables Completados:
 
-#### Resultado:
-[Completar según la revisión.]
-Las funcionalidades que no hayan sido finalizadas podrán continuar en el siguiente Sprint, registrándose las tareas pendientes correspondientes.
-Evidencia:
-[Agregar enlace o captura.]
+*  Pantallas (Activities): Se implementaron con éxito las Activities correspondientes al alcance planificado en Android.
+Documentación del Proyecto: Se completó la documentación técnica y funcional asociada al módulo/Sprint.
+
+* Alcance Pendiente / No Finalizado:
+
+Flujo de Navegabilidad: No se logró completar al 100% el flujo de navegación inter-activity y la integración total entre las vistas.
 
 
 ***
@@ -199,7 +195,6 @@ Evidencia:
 * Se logró organizar el repositorio y establecer una estructura de trabajo mediante ramas.
 * Se distribuyeron las Activities y responsabilidades entre los integrantes.
 * Se avanzó en la documentación del proyecto.
-* Se comenzó a trabajar de manera coordinada mediante GitHub Issues, Projects y Wiki.
 * Se logró reutilizar la estructura existente del proyecto Android como base para el nuevo repositorio.
 
 #### ¿Qué dificultades tuvimos?
