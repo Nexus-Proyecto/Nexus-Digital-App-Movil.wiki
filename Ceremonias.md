@@ -2,7 +2,8 @@
 
 ### Detalle de las ceremonias
 ## Sprint Planning
-* Fecha: 07/09/2026
+
+* Fecha: 08/09/2026
 
 #### Participantes:
 * Griselda Leonor Aguirre (Scrum Master/ Developer)
@@ -81,7 +82,7 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 
 ## Daily Scrum
 
-#### Fecha: 08/09/2026
+* Fecha: 08/09/2026
 
 #### Participantes:
 * Griselda Leonor Aguirre (Scrum Master/ Developer)
@@ -130,7 +131,9 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 
 ## Sprint Review
 
-#### Fecha:
+* Fecha:16/09/26
+* Hora: 20.00hs
+* Modalidad: Meet
 
 #### Participantes: 
 * Griselda Leonor Aguirre (Scrum Master/ Developer)
@@ -154,14 +157,14 @@ Continuar con el desarrollo de las tareas asignadas a cada integrante y mantener
 
 #### Historias de Usuario revisadas:
 
-# US01 – Registrarse
-# US02 – Iniciar sesión
-# US03 – Visualizar catálogo
-# US04 – Visualizar detalle de producto
-# US05 – Consultar perfil
-# US06 – Cerrar sesión
-# US07 – Comunicación con el backend (proximo sprint)
-# US08 – Navegar entre las Activities
+* US01 – Registrarse
+* US02 – Iniciar sesión
+* US03 – Visualizar catálogo
+* US04 – Visualizar detalle de producto
+* US05 – Consultar perfil
+* US06 – Cerrar sesión
+* US07 – Comunicación con el backend (proximo sprint)
+* US08 – Navegar entre las Activities
 
 #### Observaciones / feedback:
 [Completar con las observaciones realizadas por el equipo, docente o Scrum Master durante la revisión.]
