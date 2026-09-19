@@ -4,6 +4,8 @@
 ## Sprint Planning
 
 * Fecha: 08/09/2026
+* Hora: 19.30 hs
+* Modalidad: Meet
 
 #### Participantes:
 * Griselda Leonor Aguirre (Scrum Master/ Developer)
@@ -74,15 +76,17 @@ La aplicación estará organizada inicialmente en las siguientes pantallas princ
 | Griselda Aguirre       | Detalle del producto   | `DetailActivity.java`   | `activity_detail.xml`   | Visualización de la información completa del producto seleccionado. |
 | Andrés Raffaelli   | Perfil / Configuración | `ProfileActivity.java`  | `activity_profile.xml`  | Visualización de los datos del usuario y cierre de sesión.          |
 
-
+* [Captura de pantalla de Meet](https://drive.google.com/file/d/1xyMJauoWvfsDcvcTNwBNY2KupF8yBLol/view?usp=drive_link)
 ***
 
 
 
 
-## Daily Scrum
+##  Daily Scrum
 
-* Fecha: 08/09/2026
+* Fecha: 11/09/2026
+* Hora: 20.00hs
+* Modalidad: Meet
 
 #### Participantes:
 * Griselda Leonor Aguirre (Scrum Master/ Developer)
