@@ -22,7 +22,13 @@
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
 - Documento colaborativo → [Enlace]
 
+* Mi Pull Request (README completo + HomeActivity):(https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/pull/13)
+* Casos de prueba CP-05 y CP-06 (Planilla Test Case): completados
+* Justificación de autenticación JWT: agregada al Documento de Ciberseguridad
+
 ## Decisiones técnicas
-*
+* Para la pantalla de Catálogo (HomeActivity) se usó un RecyclerView con datos de ejemplo (mock), con los mismos campos que va a devolver el backend real (id_producto, nombre, descripcion, precio, stock, id_usuario, vendedor_nombre), obtenidos de la actividad de identificación de JSON de Aplicaciones Móviles.
+* La navegación desde el Catálogo hacia el Detalle de producto se resolvió mediante Intent, enviando el id_producto como extra.
+* Se eligió JWT como mecanismo de autenticación para la app (ver justificación completa en el documento de Ciberseguridad).
 *
 *
