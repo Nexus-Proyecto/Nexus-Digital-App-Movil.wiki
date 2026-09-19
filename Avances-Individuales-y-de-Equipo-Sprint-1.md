@@ -43,21 +43,20 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 09/09   |                 |  |  |
-| 10/09    |                 |                |  |
-| 11/09   |                 |                |  |
-| 12/09    |                 |                |  |
-| 13/09    |                 |                |  |
-| 18    |                 |                |  |
-| 19    |                 |                |  |
-| 20    |  |                |  |
-| 21    |  |  |  |
-| 22    |  |  |  |
-| 23    |  |  | |
-| 24    |                 |                |  |
-| 21/09    |  |  | |
-| 22/09    |                 |                |  |
-
+| 09/09   | Revisé la organización inicial del proyecto móvil y la estructura del repositorio| Comenzar a clonar el repositorio y crear mi rama personal| Ninguno |
+| 10/09    | Comencé a clonar el repositorio | Cloné el repositorio (al principio el equivocado) y luego el correcto, Nexus-Digital-App-Movil; creé mi rama yohana-grosso| Cloné por error el repositorio Nexus-Digital en lugar de Nexus-Digital-App-Movil; ya lo resolví |
+| 11/09   | Creé mi rama de trabajo | Actualicé el README del proyecto con la descripción, tecnologías, tabla de pantallas y requerimientos | Ninguno |
+| 12/09    | Actualicé el README | Realicé la actividad de identificación de JSON (Clase 03, Aplicaciones Móviles), revisando los endpoints reales del backend Django que usé para definir los campos de mi modelo Producto | Ninguno |
+| 13/09    | Completé la identificación de endpoints JSON | Comencé a armar HomeActivity: modelo Producto, ProductoAdapter y layouts (item_producto y activity_home) | Ninguno |
+| 14/09    | Armé HomeActivity, Producto y ProductoAdapter | Terminé HomeActivity con RecyclerView y datos de ejemplo, y registré la Activity en el AndroidManifest | Ninguno |
+| 15/09    | Terminé HomeActivity | Hice mi Pull Request hacia develop; al mergear encontré y resolví un conflicto en el AndroidManifest (faltaban LoginActivity y DetailActivity). Entrega de la Evidencia 2 | Conflicto de merge en el AndroidManifest.xml, ya resuelto |
+| 16/09    |       -          |        -        | - |
+| 17/09    | Resolví el conflicto y dejé mi PR listo | Completé mis casos de prueba CP-05 y CP-06 en la Planilla Test Case, y escribí la justificación de autenticación JWT para el documento de Ciberseguridad| Ninguno |
+| 18/09    | Completé los casos de prueba y la justificación de JWT | Trabajé en la Issue de Planning Poker, revisando las 9 Historias de Usuario y comentando mi estimación individual según Fibonacci. También completé mi parte en las páginas de Avances Individuales y Bitácora de la Wiki | Ninguno |
+| 19/09    | Comenté mi estimación individual en Planning Poker | Completé mi Daily Scrum en la Wiki y revisé que mi parte de la documentación esté ordenada | Ninguno |
+| 20/09    |  |                |  |
+| 21/09    |  |  |  |
+| 22/09    |  |  |  |
 
 
 ### Daily Scrum - Laura Molina
