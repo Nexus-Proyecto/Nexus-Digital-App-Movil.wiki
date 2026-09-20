@@ -3,13 +3,14 @@
 
 
 ## Reuniones
-@MariaSoledadScarlata
-- Reunión de equipo: 08/09/26 (podemos agregar de que se hablo)
-Participantes:Griselda Leonor Aguirre(Scrum Master/Developer), Juan Ignacio Alonso(Product Owner/Developer), Laura Molina(Developer), Auguso Andres Raffaeli(Developer), Yohana Eugenia Grosso(Developer), María Soledad Scarlata(Developer).
 
-Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
+- Reunión de equipo: 08/09/26 
+### Participantes:
+Griselda Leonor Aguirre(Scrum Master/Developer), Juan Ignacio Alonso(Product Owner/Developer), Laura Molina(Developer), Auguso Andres Raffaeli(Developer), Yohana Eugenia Grosso(Developer), María Soledad Scarlata(Developer).
 
-Decisiones / acuerdos:
+### Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
+
+### Decisiones / acuerdos:
 Se acordó el siguiente reparto de tareas:
 Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad se encargará de la Autenticación/Login (LoginActivity), Juan trabajara en Registro de Usuario (RegisterActivity), Yohana desarrollará el Catálogo/Listado Principal (HomeActivity), Griselda se ocupará del Detalle del Recurso (DetailActivity) y Andrés hará la pantalla Perfíl/Configuración (ProfileActivity).
 - Reunión de equipo: 16/09/26
@@ -37,5 +38,4 @@ Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad s
 * Para la pantalla de Catálogo (HomeActivity) se usó un RecyclerView con datos de ejemplo (mock), con los mismos campos que va a devolver el backend real (id_producto, nombre, descripcion, precio, stock, id_usuario, vendedor_nombre), obtenidos de la actividad de identificación de JSON de Aplicaciones Móviles.
 * La navegación desde el Catálogo hacia el Detalle de producto se resolvió mediante Intent, enviando el id_producto como extra.
 * Se eligió JWT como mecanismo de autenticación para la app (ver justificación completa en el documento de Ciberseguridad).
-*
-*
+
