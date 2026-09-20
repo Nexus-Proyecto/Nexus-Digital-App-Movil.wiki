@@ -3,8 +3,15 @@
 
 
 ## Reuniones
-
+@MariaSoledadScarlata
 - Reunión de equipo: 08/09/26 (podemos agregar de que se hablo)
+Participantes:Griselda Leonor Aguirre(Scrum Master/Developer), Juan Ignacio Alonso(Product Owner/Developer), Laura Molina(Developer), Auguso Andres Raffaeli(Developer), Yohana Eugenia Grosso(Developer), María Soledad Scarlata(Developer).
+
+Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
+
+Decisiones / acuerdos:
+Se acordó el siguiente reparto de tareas:
+Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad se encargará de la Autenticación/Login (LoginActivity), Juan trabajara en Registro de Usuario (RegisterActivity), Yohana desarrollará el Catálogo/Listado Principal (HomeActivity), Griselda se ocupará del Detalle del Recurso (DetailActivity) y Andrés hará la pantalla Perfíl/Configuración (ProfileActivity).
 - Reunión de equipo: 16/09/26
 - Reunión de equipo:
 
