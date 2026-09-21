@@ -23,7 +23,8 @@ Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad s
 
 ## Documentación
 
-* Documentos colaborativos: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
+* Documentos colaborativos: 
+* Drive de trabajo y distribución de tareas de proyecto de ABP Nexus Digital: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
 * https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
