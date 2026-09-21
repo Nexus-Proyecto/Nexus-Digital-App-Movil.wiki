@@ -73,7 +73,7 @@
 | 18/09 |                 |                |  |
 | 19/09 | Sin actividad | Repasar material de estudiode Proyecto II. | Ninguno |
 | 20/09 | Repasé el material de HU y US y Planning Poker. | Hacer las votaciones y asignación de puntos en el Planning Poker. | Ninguno |
-| 21/09 | Hice el Planning Poker y puse mis puntos asignados. | Esperar las estimaciones del resto de mis compañeros. | Ninguno |
+| 21/09 | Hice el Planning Poker y puse mis puntos asignados. Cloné el repositorio | Esperar las estimaciones del resto de mis compañeros. | Ninguno |
 | 22/09 |                 |                |  |
 
 
