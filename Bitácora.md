@@ -26,7 +26,7 @@ Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad s
 * Documentos colaborativos: 
 * Drive de trabajo y distribución de tareas de proyecto de ABP Nexus Digital: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
-* https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
+* Evidencia Evaluativa 5 - Proyecto Integrador ll: https://docs.google.com/document/d/1PTdIaTdBGUtPTeHJ_9AjTgk-EPPz59Oj/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
 ## Evidencias
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
