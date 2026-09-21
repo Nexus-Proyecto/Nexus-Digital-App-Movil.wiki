@@ -13,7 +13,7 @@
 * Yohana Eugenia Grosso(Developer), 
 * María Soledad Scarlata(Developer).
 
-### Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
+* Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
 
 ### Decisiones / acuerdos:
 Se acordó el siguiente reparto de tareas:
