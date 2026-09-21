@@ -63,20 +63,19 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 13    |                 |  |  |
-| 14    |                 |                |  |
-| 15    |                 |                |  |
-| 16    |                 |                |  |
-| 17    |                 |                |  |
-| 18    |                 |                |  |
-| 19    |                 |                |  |
-| 20    |  |                |  |
-| 21    |  |  |  |
-| 22    |  |  |  |
-| 23    |  |  | |
-| 24    |                 |                |  |
-| 21/09    |  |  | |
-| 22/09    |                 |                |  |
+| 11/09 | Creé mi rama personal y revisé el repositorio. | Lectura de las consignas y armado a mano del resumen de tareas para organizarme. | Ninguno |
+| 12/09 | Organicé las tareas y los requerimientos de la pantalla. | Avanzar con el curso de Cisco. | Ninguno |
+| 13/09 | Hice parte del curso de Cisco. | Crear SplashActivity, hacer el layout y programar la lógica del token JWT con SharedPreferences. | Tuve problemas con Android Studio al crear la Activity y errores con la clase R, pero lo resolví creando los archivos a mano. |
+| 14/09 | Terminé la SplashActivity con su layout y el AndroidManifest. | Probar la app, actualizar la documentación del README y subir los cambios a mi rama. | Ninguno |
+| 15/09 | Subí los cambios de la app y del README. | Hacer mi parte de Ciberseguridad (análisis de CORS en settings.py y propuesta de solución) para la entrega de la Evidencia 2. | Ninguno |
+| 16/09 | Entregué la parte de Ciberseguridad de la Evidencia 2. | Participar en la reunión de Meet con el grupo. | Ninguno |
+| 17/09 | Estuve en la reunión de Meet con el equipo. | Sin tareas asignadas para el día. | Ninguno |
+| 18/09 |                 |                |  |
+| 19/09 | Sin actividad | Repasar material de estudiode Proyecto II. | Ninguno |
+| 20/09 | Repasé el material de HU y US y Planning Poker. | Hacer las votaciones y asignación de puntos en el Planning Poker. | Ninguno |
+| 21/09 | Hice el Planning Poker y puse mis puntos asignados. | Esperar las estimaciones del resto de mis compañeros. | Ninguno |
+| 22/09 |                 |                |  |
+
 
 
 
