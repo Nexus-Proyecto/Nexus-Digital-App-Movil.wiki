@@ -6,7 +6,12 @@
 
 - Reunión de equipo: 08/09/26 
 ### Participantes:
-Griselda Leonor Aguirre(Scrum Master/Developer), Juan Ignacio Alonso(Product Owner/Developer), Laura Molina(Developer), Auguso Andres Raffaeli(Developer), Yohana Eugenia Grosso(Developer), María Soledad Scarlata(Developer).
+* Griselda Leonor Aguirre(Scrum Master/Developer), 
+* Juan Ignacio Alonso(Product Owner/Developer), 
+* Laura Molina(Developer), 
+* Auguso Andres Raffaeli(Developer), 
+* Yohana Eugenia Grosso(Developer), 
+* María Soledad Scarlata(Developer).
 
 ### Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
 
@@ -23,12 +28,10 @@ Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad s
 * https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
 ## Evidencias
-
+* ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
 * Capturas
 * Videos
 * PR
-* ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
-- Documento colaborativo → [Enlace]
 
 * Mi Pull Request (README completo + HomeActivity):(https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/pull/13)
 * Casos de prueba CP-05 y CP-06 (Planilla Test Case): completados
