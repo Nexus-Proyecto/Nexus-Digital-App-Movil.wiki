@@ -17,7 +17,7 @@
 
 ### Decisiones / acuerdos:
 Se acordó el siguiente reparto de tareas:
-Laura quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), Soledad se encargará de la Autenticación/Login (LoginActivity), Juan trabajara en Registro de Usuario (RegisterActivity), Yohana desarrollará el Catálogo/Listado Principal (HomeActivity), Griselda se ocupará del Detalle del Recurso (DetailActivity) y Andrés hará la pantalla Perfíl/Configuración (ProfileActivity).
+**Laura** quedo a cargo de la pantalla Splash/Bienvenida (splashActivity), **Soledad** se encargará de la Autenticación/Login (LoginActivity), **Juan** trabajara en Registro de Usuario (RegisterActivity), **Yohana** desarrollará el Catálogo/Listado Principal (HomeActivity),** Griselda** se ocupará del Detalle del Recurso (DetailActivity) y **Andrés** hará la pantalla Perfíl/Configuración (ProfileActivity).
 - Reunión de equipo: 16/09/26
 - Reunión de equipo:
 
