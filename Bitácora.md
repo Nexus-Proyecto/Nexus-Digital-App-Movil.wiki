@@ -63,3 +63,8 @@ Se acordó el siguiente reparto de tareas:
 * Iniciar el desarrollo de las tareas asignadas para el Sprint 2.
 * Validar la implementación de la navegabilidad en los prototipos/código base.
 * Realizar seguimiento de avances en las reuniones diarias (Dailies).
+
+----
+
+## Flujo de trabajo con Git
+* Se recuerdan los pasos de trabajo con las ramas personales para evitar conflictos con las tareas a realizar. Cada integrante debe trabajar en su propia rama, haciendo commits específicos para cada tarea. Una vez verificado el funcionamiento local, se envía un PR hacia la rama develop, donde el Scrum Master revisará los cambios y, si es necesario, resolverá conflictos o solicitará su corrección al autor. Finalmente, cuando develop esté estable y probado, el Scrum Master integrará los cambios en main.
