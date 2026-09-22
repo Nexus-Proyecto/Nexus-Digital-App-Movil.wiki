@@ -92,7 +92,7 @@
 | 19    |     Avancé en el curso de ciberseguridad y finalicé la capacitación            |    Analizar e identificar qué medidas de ciberseguridad aplicar en el proyecto            | Ninguno |
 | 20    | Trabajar en las estimaciones de HU |Continuar en la ISSUE antes de realizar el consenso               | Ninguno |
 | 21    | Revisión del proyecto para el avance en el sprint  2 | Meet con el equipo para el consenso | coincidir en el debate (solucionado) |
-| 22    |  Consenso listo, revisión de la entrega "Evidencia " |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
+| 22    |  Consenso listo, revisión de la entrega "Evidencia 5" |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
 | 23    |  |  | |
 | 24    |                 |                |  |
 | 21/09    |  |  | |
