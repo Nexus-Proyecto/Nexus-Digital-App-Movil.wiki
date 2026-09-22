@@ -83,16 +83,16 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 13    |                 |  |  |
-| 14    |                 |                |  |
-| 15    |                 |                |  |
-| 16    |                 |                |  |
-| 17    |                 |                |  |
-| 18    |                 |                |  |
-| 19    |                 |                |  |
-| 20    |  |                |  |
-| 21    |  |  |  |
-| 22    |  |  |  |
+| 13    | Inicie el proyecto                |analizar cada punto y requerimiento del proyecto  |ninguno  |
+| 14    |      ver  las tareas asignadas           |                |Clonar el repositorio, crear mi rama personal  |Pequeño problema con el mail
+| 15    |     Actualizar mi parte del README          |  Trabajar en Android studio y en la creacion de la Activity             |Ninguno  |
+| 16    |       Creacion de mi Activity           |      Continuar con los detalles de la activity          | Ninguno |
+| 17    |       Avance en el perfil de usuario y pantalla de contacto          |     Controlar el funcionamiento del codigo            |Android studio se relentizo  |
+| 18    |        guardar los cambios, commit y creación del Pull Request         |       esperar la revisión del PR, iniciar nueva tarea, corregir observaciones.         | Ninguno |
+| 19    |     Avancé en el curso de ciberseguridad y finalicé la capacitación            |    Analizar e identificar qué medidas de ciberseguridad aplicar en el proyecto            | Ninguno |
+| 20    | Trabajar en las estimaciones de HU |Continuar en la ISSUE antes de realizar el consenso               | Ninguno |
+| 21    | Revisión del proyecto para el avance en el sprint  2 | Meet con el equipo para el consenso | coincidir en el debate (solucionado) |
+| 22    |  Consenso listo, revisión de la entrega "Evidencia " |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
 | 23    |  |  | |
 | 24    |                 |                |  |
 | 21/09    |  |  | |
