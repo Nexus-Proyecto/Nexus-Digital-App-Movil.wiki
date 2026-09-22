@@ -16,7 +16,7 @@
 | 18/09   | Trabajé en la revisión de la documentación, las Issues y las páginas de la Wiki para verificar que la información esté completa y organizada | Continuar con la preparación del Anexo II, las capturas y revisar las evidencias necesarias para el cierre del Sprint 1. | Ninguno |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
-| 21/09    |  |  | |
+| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint.  | |
 | 22/09    |                 |                |  |
 
 ### Daily Scrum - Juan Alonso
@@ -55,7 +55,7 @@
 | 18/09    | Completé los casos de prueba y la justificación de JWT | Trabajé en la Issue de Planning Poker, revisando las 9 Historias de Usuario y comentando mi estimación individual según Fibonacci. También completé mi parte en las páginas de Avances Individuales y Bitácora de la Wiki | Ninguno |
 | 19/09    | Comenté mi estimación individual en Planning Poker | Completé mi Daily Scrum en la Wiki y revisé que mi parte de la documentación esté ordenada | Ninguno |
 | 20/09    |  |                |  |
-| 21/09    |  |  |  |
+| 21/09    |  | |  |
 | 22/09    |  |  |  |
 
 
