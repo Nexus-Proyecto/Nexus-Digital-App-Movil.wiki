@@ -23,19 +23,19 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 09/09    |                 |  |  |
-| 10/09    |                 |                |  |
-| 11/09    |                 |                |  |
-| 12/09   |                 |                |  |
-| 13/09    |                 |                |  |
-| 14/09    |                 |                |  |
-| 15/09    |                 |                |  |
+| 09/09    | Consulte la organización del proyecto móvil.     | Clone el repositorio en mi maquina de forma local y cree mi rama | Ninguno |
+| 10/09    | Organice las tareas que tenia que realizar       | Hice lan instalaciones que me faltaban para poder trabajar con la parte movil               | Me costo la instalación, me guie con un video en YouTube y la guía del profesor |
+| 11/09    |Comence a realizar el curso de cisco de ciberseguridad             |  Actualice mi README              | Ninguno |
+| 12/09   |  Comence con la actividad de Registro de Usuario               |  Aplique los cambios          | Tuve conflictos que pude solucionar aplicando viendo guias  |
+| 13/09    | Termine con la parte de Registro de usuario, comence con la de Validacion de registro   | Aplique los cambios y controle que todo funcione               | Ninguna  |
+| 14/09    |  Termine el modulo tres del curso de  Cisco      |    Hice el merge a la rama develop de los cambios al README y lo realizado en la aplicación Movil            | Ninguno |
+| 15/09    |  Hice el merge de las ramas de mis compañeros a Develop      | Solucione conflictos en el README               | Ninguno |
 | 16/09    |  |                |  |
 | 17/09    |  |  |  |
-| 18/09    |  |  |  |
+| 18/09    | Trabaje en la Issue de Planning Poker | Organice y complete mi parte | Tuve que refrescar conocimientos |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
-| 21/09    |  |  | |
+| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint. | |
 | 22/09    |                 |                |  |
 
 
