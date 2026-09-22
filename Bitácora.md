@@ -30,6 +30,8 @@ Se acordó el siguiente reparto de tareas:
 
 ## Evidencias
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
+* [Captura de pantalla de Projects](https://drive.google.com/file/d/1P0I37QCpHUDz0XQsf488ikj_3yK4Ff0v/view?usp=sharing)
+* [Captura de pantalla de puntos HU](https://drive.google.com/file/d/1CfjQ3Kwz5vtrBvjVXXgAdKdGxZ-VrAYV/view?usp=sharing)
 
 
 ### Votaciones individuales:
