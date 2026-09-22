@@ -16,7 +16,7 @@
 | 18/09   | Trabajé en la revisión de la documentación, las Issues y las páginas de la Wiki para verificar que la información esté completa y organizada | Continuar con la preparación del Anexo II, las capturas y revisar las evidencias necesarias para el cierre del Sprint 1. | Ninguno |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
-| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint.  | |
+| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint.  |Ninguno|
 | 22/09    |                 |                |  |
 
 ### Daily Scrum - Juan Alonso
