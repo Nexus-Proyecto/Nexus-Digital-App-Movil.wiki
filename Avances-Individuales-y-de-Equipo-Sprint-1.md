@@ -35,7 +35,7 @@
 | 18/09    | Trabaje en la Issue de Planning Poker | Organice y complete mi parte | Tuve que refrescar conocimientos |
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
-| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint. | |
+| 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint. | Ninguno |
 | 22/09    |                 |                |  |
 
 
