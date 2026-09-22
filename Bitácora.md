@@ -43,3 +43,23 @@ Se acordó el siguiente reparto de tareas:
 * La navegación desde el Catálogo hacia el Detalle de producto se resolvió mediante Intent, enviando el id_producto como extra.
 * Se eligió JWT como mecanismo de autenticación para la app (ver justificación completa en el documento de Ciberseguridad).
 
+# Reunion - Puesta en marcha Sprint 2 y Navegabilidad
+
+## Información general
+* **Fecha:** 22 de septiembre de 2026
+* **Tipo de evento:** Reunión de equipo (Meet)
+* **Objetivo principal:** Coordinar la navegabilidad de la aplicación e iniciar formalmente el Sprint 2.
+
+---
+
+## Puntos tratados y acuerdos
+* **Flujo de navegabilidad:** Se revisó y definió la estructura de navegación de la app para asegurar una experiencia de usuario fluida y coherente entre pantallas.
+* **Inicio del Sprint 2:** Se establecieron las prioridades, tareas clave y distribución de responsabilidades para dar comienzo a este nuevo ciclo de desarrollo.
+* **Alineación del equipo:** Se aclararon dudas técnicas y organizativas para mantener un ritmo de trabajo coordinado.
+
+---
+
+## Próximos pasos
+* Iniciar el desarrollo de las tareas asignadas para el Sprint 2.
+* Validar la implementación de la navegabilidad en los prototipos/código base.
+* Realizar seguimiento de avances en las reuniones diarias (Dailies).
