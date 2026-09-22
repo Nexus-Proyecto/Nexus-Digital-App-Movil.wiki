@@ -30,10 +30,20 @@ Se acordó el siguiente reparto de tareas:
 
 ## Evidencias
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
-* Capturas
-* Videos
-* PR
 
+
+### Votaciones individuales:
+* [Captura de pantalla](https://drive.google.com/file/d/1Hjbs_iQedUHTRAqPLjYuEksft-VqePjZ/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/1Sc1NVIe2B3uJf8-kQDwHrs5GIGOk0d43/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/1BCC4aeZjQCAz9Jju-rM3iQiKKo8kftsY/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/132bWpZr8G6KEewEJ09g1i0WTBbsYhM9-/view?usp=sharing)
+
+### Consenso final:
+* [Captura de pantalla](https://drive.google.com/file/d/1yVtnPqyVgONcsBrwZwCxxYuOJUiq1BRg/view?usp=sharing)
+
+Actualización en GitHub Projects:
+
+### Tareas de Integrantes
 * Mi Pull Request (README completo + HomeActivity):(https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/pull/13)
 * Casos de prueba CP-05 y CP-06 (Planilla Test Case): completados
 * Justificación de autenticación JWT: agregada al Documento de Ciberseguridad
