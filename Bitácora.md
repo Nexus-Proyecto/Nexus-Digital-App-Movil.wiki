@@ -1,10 +1,6 @@
 #### Aquí se recopilan las anotaciones, reuniones, acuerdos, decisiones, avances, evidencias y documentos colaborativos generados durante el desarrollo del Sprint 1.
 
 
-
-## Reuniones
-
-- Reunión de equipo: 08/09/26 
 ### Participantes:
 * Griselda Leonor Aguirre(Scrum Master/Developer), 
 * Juan Ignacio Alonso(Product Owner/Developer), 
@@ -12,6 +8,27 @@
 * Auguso Andres Raffaeli(Developer), 
 * Yohana Eugenia Grosso(Developer), 
 * María Soledad Scarlata(Developer).
+
+## Evidencias
+* ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
+* [Captura de pantalla de Projects](https://drive.google.com/file/d/1P0I37QCpHUDz0XQsf488ikj_3yK4Ff0v/view?usp=sharing)
+* [Actualización en GitHub Projects:](https://drive.google.com/file/d/1CfjQ3Kwz5vtrBvjVXXgAdKdGxZ-VrAYV/view?usp=sharing)
+
+
+### Votaciones individuales:
+* [Captura de pantalla](https://drive.google.com/file/d/1Hjbs_iQedUHTRAqPLjYuEksft-VqePjZ/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/1Sc1NVIe2B3uJf8-kQDwHrs5GIGOk0d43/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/1BCC4aeZjQCAz9Jju-rM3iQiKKo8kftsY/view?usp=sharing)
+* [Captura de pantalla](https://drive.google.com/file/d/132bWpZr8G6KEewEJ09g1i0WTBbsYhM9-/view?usp=sharing)
+
+### Consenso final:
+* [Captura de pantalla](https://drive.google.com/file/d/1yVtnPqyVgONcsBrwZwCxxYuOJUiq1BRg/view?usp=sharing)
+
+
+
+## Reuniones
+
+- Reunión de equipo: 08/09/26 
 
 * Temas tratados: Se realizó el reparto el reparto de pantallasv(Activities) del proyecto Nexus Digital entre los integrantes del equipo, definiendo para cada uno la clase Java, el archivo de layout XML correspondiente y sus responsabilidad dentro de la app.
 
@@ -28,22 +45,7 @@ Se acordó el siguiente reparto de tareas:
 
 * Evidencia Evaluativa 5 - Proyecto Integrador ll: https://docs.google.com/document/d/1PTdIaTdBGUtPTeHJ_9AjTgk-EPPz59Oj/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
-## Evidencias
-* ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
-* [Captura de pantalla de Projects](https://drive.google.com/file/d/1P0I37QCpHUDz0XQsf488ikj_3yK4Ff0v/view?usp=sharing)
-* [Captura de pantalla de puntos HU](https://drive.google.com/file/d/1CfjQ3Kwz5vtrBvjVXXgAdKdGxZ-VrAYV/view?usp=sharing)
 
-
-### Votaciones individuales:
-* [Captura de pantalla](https://drive.google.com/file/d/1Hjbs_iQedUHTRAqPLjYuEksft-VqePjZ/view?usp=sharing)
-* [Captura de pantalla](https://drive.google.com/file/d/1Sc1NVIe2B3uJf8-kQDwHrs5GIGOk0d43/view?usp=sharing)
-* [Captura de pantalla](https://drive.google.com/file/d/1BCC4aeZjQCAz9Jju-rM3iQiKKo8kftsY/view?usp=sharing)
-* [Captura de pantalla](https://drive.google.com/file/d/132bWpZr8G6KEewEJ09g1i0WTBbsYhM9-/view?usp=sharing)
-
-### Consenso final:
-* [Captura de pantalla](https://drive.google.com/file/d/1yVtnPqyVgONcsBrwZwCxxYuOJUiq1BRg/view?usp=sharing)
-
-Actualización en GitHub Projects:
 
 ### Tareas de Integrantes
 * Mi Pull Request (README completo + HomeActivity):(https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/pull/13)
