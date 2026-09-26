@@ -18,6 +18,15 @@
 | 20/09    |                 |                |  |
 | 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint.  |Ninguno|
 | 22/09    |                 |                |  |
+| 22/09    |  Organicé junto con el equipo la planificación del Sprint 2 y la distribución de tareas entre los seis integrantes. Se definieron los grupos de trabajo para Aplicaciones Móviles, Testing y Ciberseguridad.               |   Comenzar con las tareas asignadas de Aplicaciones Móviles y definir las funcionalidades a implementar.             | Ninguna |
+| 23/09    |  Avancé en la implementación de la funcionalidad del carrito de compras y en la integración entre el detalle del producto y el carrito.      | Continuar con el desarrollo del carrito, incluyendo gestión de cantidades, eliminación de productos y cálculo del total.              | Ninguno |
+| 24/09    | Finalicé la implementación del carrito de compras y realicé una compilación del proyecto para verificar que no hubiera errores. |  Preparar el commit, push y Pull Request de los cambios hacia develop.              |El flujo completo todavía no pudo probarse porque la navegabilidad general de la aplicación estaba pendiente.  |
+| 25/09    | Realicé el commit y push de la funcionalidad del carrito, abrí el Pull Request hacia develop y posteriormente se realizó el merge. | Revisar la organización de las ramas y crear una nueva rama personal para continuar con el siguiente trabajo. | Ninguno  |
+| 26/09    ||  Creé y subí la nueva rama feature/aguirre-griselda y verifiqué que estuviera sincronizada y sin cambios pendientes. | Ninguno |
+| 27/09    |  |  | |
+| 28/09    |                 |                |  |
+| 29/09    |  |  |  |
+| 30/09    |                 |                |  |
 
 ### Daily Scrum - Juan Alonso
 
@@ -36,7 +45,7 @@
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
 | 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint. | Ninguno |
-| 22/09    |                 |                |  |
+
 
 
 ### Daily Scrum - Yohana Grosso
