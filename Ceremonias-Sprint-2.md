@@ -4,8 +4,8 @@
 **Hora:** 20.00 hs
 **Modalidad:** Meet
 **Participantes**:
-* Griselda Leonor Aguirre (Product Owner / Developer)
-* Juan Ignacio Alonso (Scrum Master / Developer)
+* Griselda Leonor Aguirre (Scrum Master / Developer)
+* Juan Ignacio Alonso (Product Owner / Developer)
 * Yohana Eugenia Grosso (Developer)
 * María Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
@@ -86,5 +86,58 @@ Todo el equipo | Integración | Integración de funcionalidades, revisión gener
 * Integrar progresivamente las funcionalidades para reducir conflictos entre ramas.
 
 **Evidencia**:
+
+[Captura de pantalla de Meet]
+
+# Daily Scrum
+**Fecha**:
+**Hora**:
+**Modalidad:** Meet
+
+**Participantes**:
+* Griselda Leonor Aguirre (Scrum Master / Developer)
+* Juan Ignacio Alonso (Product Owner / Developer)
+* Yohana Eugenia Grosso (Developer)
+* María Soledad Scarlata (Developer)
+* Augusto Andrés Raffaeli (Developer)
+* Laura Molina (Developer)
+
+**Avances:**
+* Se revisó el objetivo y alcance del Sprint 2.
+* Se organizaron las tareas correspondientes a las 13 Historias de Usuario.
+* Se distribuyeron las responsabilidades entre Aplicaciones para Móviles, Testeador de Software y Ciberseguridad.
+* Se avanzó en la conexión de la aplicación Android con el backend mediante la API REST.
+* Se comenzaron a integrar los endpoints necesarios para las funcionalidades del sistema.
+* Se avanzó en la implementación de las operaciones CRUD correspondientes a la HU10.
+* Se comenzó a trabajar en la búsqueda y filtrado de productos correspondientes a la HU11.
+* Se avanzó en la implementación del carrito correspondiente a la HU12.
+* Se comenzaron a definir las pruebas correspondientes a las funcionalidades implementadas.
+* Se revisaron aspectos relacionados con validaciones y seguridad.
+* Se continuó con la actualización de la documentación del proyecto.
+
+**Trabajo pendiente:**
+* Finalizar la integración de los endpoints restantes.
+* Completar las operaciones CRUD de productos.
+* Completar la búsqueda y filtrado de productos.
+* Finalizar la gestión del carrito.
+* Implementar y probar la confirmación de compra.
+* Implementar la generación de órdenes.
+* Verificar la actualización del stock.
+* Ejecutar los casos de prueba.
+* Registrar las evidencias de testing.
+* Completar las revisiones de seguridad.
+* Resolver los errores detectados durante la integración.
+* Integrar los cambios pendientes en develop.
+
+**Impedimentos:**
+La integración de la aplicación Android con el backend requiere verificar previamente los endpoints disponibles y el formato de las solicitudes y respuestas.
+Algunas funcionalidades dependen de la comunicación entre las diferentes áreas de trabajo.
+Los cambios realizados simultáneamente en distintas ramas requieren coordinación para evitar conflictos durante la integración.
+
+**Acuerdos**:
+
+Continuar con las tareas asignadas a cada integrante, mantener actualizados los Issues y el tablero Kanban, realizar pruebas durante el desarrollo y comunicar cualquier modificación que pueda afectar la integración general de la aplicación.
+
+**Evidencia:**
 
 [Captura de pantalla de Meet]
