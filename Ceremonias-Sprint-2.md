@@ -20,19 +20,19 @@ Durante este Sprint se trabajará en la comunicación entre la aplicación Andro
 También se continuará con la integración y prueba de las funcionalidades desarrolladas durante el Sprint 1.
 
 **Historias de Usuario seleccionadas:**
-HU01 – Registrarse
-HU02 – Iniciar sesión
-HU03 – Visualizar catálogo
-HU04 – Consultar detalle de producto
-HU05 – Acceder al perfil
-HU06 – Cerrar sesión
-HU07 – Navegar entre las pantallas
-HU08 – Pantalla de contacto
-HU09 – Comunicación con el servidor
-HU10 – Gestión de productos
-HU11 – Búsqueda de productos
-HU12 – Gestión del carrito
-HU13 – Confirmación de compra
+* HU01 – Registrarse
+* HU02 – Iniciar sesión
+* HU03 – Visualizar catálogo
+* HU04 – Consultar detalle de producto
+* HU05 – Acceder al perfil
+* HU06 – Cerrar sesión
+* HU07 – Navegar entre las pantallas
+* HU08 – Pantalla de contacto
+* HU09 – Comunicación con el servidor
+* HU10 – Gestión de productos
+* HU11 – Búsqueda de productos
+* HU12 – Gestión del carrito
+* HU13 – Confirmación de compra
 
 Las HU01 a HU08 corresponden principalmente a funcionalidades estructurales y de navegación desarrolladas durante el Sprint 1, que serán integradas y verificadas durante este Sprint.
 
@@ -90,8 +90,8 @@ Todo el equipo | Integración | Integración de funcionalidades, revisión gener
 [Captura de pantalla de Meet]
 
 # Daily Scrum
-**Fecha**:
-**Hora**:
+**Fecha**: 30/09/2026
+**Hora**:20hs
 **Modalidad:** Meet
 
 **Participantes**:
