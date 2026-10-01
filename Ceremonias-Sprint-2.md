@@ -94,7 +94,9 @@ Todo el equipo | Integración | Integración de funcionalidades, revisión gener
 
 # Daily Scrum
 **Fecha**: 30/09/2026
+
 **Hora**:20hs
+
 **Modalidad:** Meet
 
 **Participantes**:
