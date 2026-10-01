@@ -24,9 +24,9 @@
 | 25/09    | Realicé el commit y push de la funcionalidad del carrito, abrí el Pull Request hacia develop y posteriormente se realizó el merge. | Revisar la organización de las ramas y crear una nueva rama personal para continuar con el siguiente trabajo. | Ninguno  |
 | 26/09    ||  Creé y subí la nueva rama feature/aguirre-griselda y verifiqué que estuviera sincronizada y sin cambios pendientes. | Ninguno |
 | 27/09    |  |  | |
-| 28/09    |                 |                |  |
-| 29/09    |  |  |  |
-| 30/09    |                 |                |  |
+| 28/09    | Revisé la integración de cambios de develop y detecté que faltaban partes de la aplicación, entre ellas elementos de la navegabilidad.                |                |No se conservaba todo el trabajo de navegabilidad esperado.  |
+| 29/09    | Trabajamos con el Scrum Master en la recuperación y reorganización del código y continué completando la navegabilidad. Realicé ajustes en las pantallas y en el flujo entre ellas, incluyendo sesión, menú, perfil, contacto, detalle y carrito. | Finalizar los ajustes de navegabilidad, probar los recorridos principales y preparar los cambios para subirlos a la rama. | Dependencia de la recuperación del código eliminado y de la coordinación con los cambios realizados por otros integrantes. |
+| 30/09    | Finalicé los principales ajustes de navegabilidad. Trabajé en SplashActivity, LoginActivity, ProfileActivity, HomeActivity, CartActivity y en los layouts correspondientes. Incorporé el menú lateral y ajusté la gestión de sesión. Probé los recorridos principales. Creé el commit feat: actualiza y completa la navegabilidad, subí la rama feature/aguirre-griselda y creé el Pull Request hacia develop.                |    Verificar el Pull Request y dejar documentado el trabajo realizado. Continuar con las tareas del Sprint 2 según la integración del equipo.            | Ninguno |
 
 ### Daily Scrum - Juan Alonso
 
