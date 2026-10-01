@@ -1,8 +1,11 @@
 ## Detalle de las ceremonias
 # Sprint Planning
 **Fecha:** 18/09/2026
+
 **Hora:** 20.00 hs
+
 **Modalidad:** Meet
+
 **Participantes**:
 * Griselda Leonor Aguirre (Scrum Master / Developer)
 * Juan Ignacio Alonso (Product Owner / Developer)
