@@ -65,7 +65,19 @@
 | 19/09    | Comenté mi estimación individual en Planning Poker | Completé mi Daily Scrum en la Wiki y revisé que mi parte de la documentación esté ordenada | Ninguno |
 | 20/09    | A la espera de las estimaciones del equipo | Participar del meet de discusión final de las estimaciones (Planning Poker) y acordar el puntaje definitivo de cada HU. | Ninguno. |
 | 21/09    | Participé del meet de consenso de estimaciones | Tareas a completar del sprint 1 y organización del siguiente sprint. | Ninguno. |
-| 22/09    |  |  |  |
+| 22/09    | - | - | - |
+| 23/09    | - | Recibí la nueva asignación de tarea del equipo: me tocó el sistema de diseño (paleta de colores, tipografía y componentes visuales/botones) | Ninguno |
+| 24/09    | - | - | - |
+| 25/09    | - | - | - |
+| 26/09    | Recibí mi nueva tarea asignada | Surgieron 4 HU nuevas (Carrito y Búsqueda/Filtrado); edité mi comentario en la issue de planning poker para agregar la estimación de HU10 a HU13 | Ninguno |
+| 27/09    | - | - | - |
+| 28/09    | - | - | - |
+| 29/09    | - | - | - |
+| 30/09    | Estimé las 4 HU nuevas | Actualicé mi rama con los últimos cambios del equipo (carrito, búsqueda y filtro, splash) | Olvidé que habíamos renombrado las ramas al formato feature/apellido-nombre, tuve que ubicar para poder usar feature/grosso-yohana |
+| 01/10    | Revisé los colores y estilos existentes en la app | Definí el sistema de diseño (colors.xml y themes.xml: paleta unificada, tipografía y estilos de botones); corregí el icono del menú hamburguesa (se veía oscuro) y los botones +/- del carrito (no mostraban el símbolo); separé el trabajo en 3 commits distintos y los subí a mi rama | Ninguno |
+| 02/10    | Definí el sistema de diseño y corregí el ícono del menú y los botones del carrito | Completar mi Daily Scrum en la wiki | Ninguno |
+03/10    | - | - | - |
+04/10    | - | - | - |
 
 
 ### Daily Scrum - Laura Molina
