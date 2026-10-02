@@ -63,8 +63,8 @@
 | 17/09    | Resolví el conflicto y dejé mi PR listo | Completé mis casos de prueba CP-05 y CP-06 en la Planilla Test Case, y escribí la justificación de autenticación JWT para el documento de Ciberseguridad| Ninguno |
 | 18/09    | Completé los casos de prueba y la justificación de JWT | Trabajé en la Issue de Planning Poker, revisando las 9 Historias de Usuario y comentando mi estimación individual según Fibonacci. También completé mi parte en las páginas de Avances Individuales y Bitácora de la Wiki | Ninguno |
 | 19/09    | Comenté mi estimación individual en Planning Poker | Completé mi Daily Scrum en la Wiki y revisé que mi parte de la documentación esté ordenada | Ninguno |
-| 20/09    |  |                |  |
-| 21/09    |  | |  |
+| 20/09    | A la espera de las estimaciones del equipo | Participar del meet de discusión final de las estimaciones (Planning Poker) y acordar el puntaje definitivo de cada HU. | Ninguno. |
+| 21/09    | Participé del meet de consenso de estimaciones | Tareas a completar del sprint 1 y organización del siguiente sprint. | Ninguno. |
 | 22/09    |  |  |  |
 
 
