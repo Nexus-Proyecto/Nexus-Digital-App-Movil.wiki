@@ -78,6 +78,14 @@
 | 02/10    | Definí el sistema de diseño y corregí el ícono del menú y los botones del carrito | Completar mi Daily Scrum en la wiki | Ninguno |
 03/10    | - | - | - |
 04/10    | - | - | - |
+05/10    | - | Revisar permisos del backend (Ciberseguridad): un usuario podía agregar ítems al carrito o a la orden de otro; agregué el control en views.py para responder 403 | Ninguno |
+06/10    | Corrección de permisos en el backend | búsqueda, filtrado e imágenes de productos, y volví al repo de la app para empezar | Ninguno |
+07/10    | - | Armar el buscador y las imágenes de productos | Ninguno |
+08/10    | Planificación del buscador | Filtrado local, porque el profe indicó trabajar sin conexión; creé el ícono genérico de producto | Ninguno |
+09/10    | Ícono genérico de producto | Terminé el buscador local por nombre y descripción, la barra de búsqueda y la imagen genérica; 4 commits, merge de develop, push y PR | Ninguno |
+10/10    | Buscador subido y PR creado | Unificar botones (contacto y cerrar sesión), splash y perfil | Ninguno |
+11/10    | - | - | - |
+12/10    | - | - | - |
 
 
 ### Daily Scrum - Laura Molina
