@@ -163,10 +163,11 @@
 | 16/09    |  |                |  |
 | 17/09    |  |  |  |
 | 18/09    |Empece con lo de planning pocker la evidencia 5  | a esperar lo de las estimaciones con mis compañeros | ninguno |
-| 19/09    |  |  | |
+| 19/09    | Segui con Cisco | Para no atrasarme lo realizo de a poco |ninguno |
 | 20/09    |                 |                |  |
-| 21/09    |  |  | |
-| 22/09    |                 |                |  |
+| 21/09    |Meet 19.30   |Discutir estimaciones y ver los avances de la navegabilidad  | ninguno|
+| 22/09    | Vimos las correciones                 | Hicimos un meet asi nos sacabamos las dudas               | ninguno |
+23/09      
 
 
 
