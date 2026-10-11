@@ -167,7 +167,16 @@
 | 20/09    |                 |                |  |
 | 21/09    |Meet 19.30   |Discutir estimaciones y ver los avances de la navegabilidad  | ninguno|
 | 22/09    | Vimos las correciones                 | Hicimos un meet asi nos sacabamos las dudas               | ninguno |
-23/09      
+23/09    | Retomé el login (feature/login-autenticacion)    | Conecté la app con la API real de Django, corregí URL y campos, probé en mi celular    | solucionado |
+26/09    | Revisé objetivos de Sprint 2 y la consigna completa    | Leí el documento del profesor para entender bien mi parte    | ninguno |
+28/09    | Organización del flujo de trabajo    | Acordé cómo íbamos a manejar los mensajes de commit    | ninguno |
+01/10    | Implementé JWT en el backend (Ciberseguridad)    | LoginView emite tokens, probé con el servidor corriendo    | solucionado |
+03/10    | Reconecté el login (Usuario a Email) y probé en el celular    | Detecté un bug de un compañero que rompió la rama main    | reportado al equipo |
+04/10    | Practiqué comandos de git (fetch, merge)    | Traje los cambios de mis compañeros a mi rama    | ninguno |
+08/10    | Actualicé mi rama con develop    | Merge limpio, sin conflictos    | ninguno |
+10/10    | Implementé la confirmación de compra (HU13)    | Conecté el carrito con el backend, generé orden real, grabé video de evidencia    | solucionado |
+11/10    | Automaticé tests de login (AUT-UNIT-05 y 06)    | JUnit + Mockito, 3/3 tests pasando, actualicé planilla e Issues    | solucionado |
+     
 
 
 
