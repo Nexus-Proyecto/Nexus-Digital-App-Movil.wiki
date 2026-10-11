@@ -100,11 +100,31 @@
 | 16/09 | Entregué la parte de Ciberseguridad de la Evidencia 2. | Participar en la reunión de Meet con el grupo. | Ninguno |
 | 17/09 | Estuve en la reunión de Meet con el equipo. | Sin tareas asignadas para el día. | Ninguno |
 | 18/09 |                 |                |  |
-| 19/09 | Sin actividad | Repasar material de estudiode Proyecto II. | Ninguno |
+| 19/09 | Sin actividad | Repasar material de estudio de Proyecto II. | Ninguno |
 | 20/09 | Repasé el material de HU y US y Planning Poker. | Hacer las votaciones y asignación de puntos en el Planning Poker. | Ninguno |
 | 21/09 | Hice el Planning Poker y puse mis puntos asignados. Cloné el repositorio | Esperar las estimaciones del resto de mis compañeros. | Ninguno |
 | 22/09 |                 |                |  |
-
+| 23/09 | | | |
+| 24/09 | | | |
+| 25/09 | | | |
+| 26/09 | | | |
+| 27/09 | Sin actividad. | Eliminar rama local/remota del sprint anterior y crear la nueva rama de trabajo. | Ninguno |
+| 28/09 | Eliminé la rama vieja y creé la nueva rama de trabajo. | Sin tareas asignadas para el día. | Ninguno |
+| 29/09 | | | |
+| 30/09 | Sin actividad. | Participar en la reunión de Meet con el equipo. | Ninguno |
+| 01/10 | Estuve en la reunión de Meet con el grupo. | Sin tareas asignadas para el día. | Ninguno |
+| 02/10 | Sin actividad. | Incorporar el logo en el Splash, programar la animación y ajustar la duración. | Ninguno |
+| 03/10 | Agregué el logo animado y ajusté la duración del Splash a 5 segundos. | Sin tareas asignadas para el día. | Hubo cambios en el código |
+| 04/10 | Sin actividad. | Reemplazar el logo por versión PNG optimizada y realizar Pull Request / merge hacia develop. | Ninguno |
+| 05/10 | Actualicé el logo a formato PNG y envié los cambios a develop. | Avanzar con los módulos del curso de Ciberseguridad. | Ninguno |
+| 06/10 | Realicé módulos del curso de Ciberseguridad. | Sin tareas asignadas para el día. | Ninguno |
+| 07/10 | Sin actividad. | Lectura de consignas sobre diseño de casos de prueba y testing. | Ninguno |
+| 08/10 | Estudié las consignas y criterios para casos de testing. | Implementar y corregir controles de ciberseguridad en el backend. | Ninguno |
+| 09/10 | Trabajé en la seguridad del backend. | Pruebas de validación de seguridad en el backend, revisión de nuevas consignas y planilla de Test Cases. | Ninguno |
+| 10/10 | Realicé las pruebas de seguridad en el backend y revisé la documentación de Test Cases. | Participar en la reunión con el equipo y completar campos/casos en la planilla de Test Cases. | Ninguno |
+| 11/10 | | | |
+| 12/10 | | | |
+| 13/10 | | | |
 
 
 
