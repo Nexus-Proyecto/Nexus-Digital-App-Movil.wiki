@@ -40,7 +40,11 @@ Durante el Sprint 2 se incorporaron pruebas unitarias locales, pruebas instrumen
 * Para las pruebas instrumentadas, disponer de un emulador Android o un dispositivo físico con depuración USB habilitada.
 * Utilizar un dispositivo o emulador compatible con el `minSdk` configurado en el proyecto. Actualmente, la aplicación tiene `minSdk 24` (Android 8.0); se recomienda utilizar Android 11 (API 30) o una versión compatible posterior para reproducir el entorno de las pruebas registradas.
 
-<h2><span>3. Estrategia de automatización</span></h2><h3><span>3.1. Pirámide de pruebas</span></h3><p class="isSelectedEnd"><span>El proyecto utiliza una estrategia por capas. Se priorizan las pruebas unitarias por su rapidez y aislamiento, se complementan con pruebas de integración y se automatizan flujos seleccionados de la interfaz de usuario.</span></p><pre dir="ltr"><code dir="ltr"><span>                 /\
+## Estrategia de automatización
+
+3. Pirámide de pruebas
+El proyecto utiliza una estrategia por capas. Se priorizan las pruebas unitarias por su rapidez y aislamiento, se complementan con pruebas de integración y se automatizan flujos seleccionados de la interfaz de usuario.
+
                 / UI \
                /------\
               / Integr.\
@@ -55,9 +59,12 @@ Integración | JUnit, MockWebServer | [Completar] | Automatizar interacciones HT
 UI instrumentada | Espresso, AndroidX Test | 2 tests informados en AUT-UI-01 | Automatizar los flujos prioritarios de interacción.
 Accesibilidad automatizada | Espresso AccessibilityChecks | [Completar] | Detectar posibles problemas durante las pruebas de interfaz.
 Accesibilidad manual asistida | Accessibility Scanner | 3 pantallas revisadas | Complementar las comprobaciones automáticas mediante inspección de pantallas.
-API con Newman | Newman, Postman | [Completar si corresponde] | Automatizar solicitudes a la API mediante colecciones, si están configuradas.
 
-## 3.1. Justificación de la automatización</span></h3><ul data-spread="false"><li><strong><span>Pruebas unitarias:</span></strong><span> se automatizan porque permiten detectar rápidamente errores en validaciones, reglas y lógica de negocio sin depender de la interfaz.</span></li><li><strong><span>Pruebas de integración:</span></strong><span> se automatizan para verificar la comunicación entre componentes y el comportamiento frente a respuestas HTTP, errores y problemas de conexión.</span></li><li><strong><span>Pruebas de UI:</span></strong><span> se automatizan los escenarios prioritarios que requieren comprobar interacciones y mensajes visibles. No se duplican mediante Espresso todas las validaciones que pueden verificarse más rápidamente con pruebas unitarias.</span></li><li><strong><span>Accesibilidad:</span></strong><span> se combinan herramientas automáticas con revisión manual, porque las herramientas no detectan todos los problemas que puede experimentar una persona al utilizar la aplicación.</span></li></ul>
+## 3.1. Justificación de la automatización
+* Pruebas unitarias: se automatizan porque permiten detectar rápidamente errores en validaciones, reglas y lógica de negocio sin depender de la interfaz.
+* Pruebas de integración: se automatizan para verificar la comunicación entre componentes y el comportamiento frente a respuestas HTTP, errores y problemas de conexión.
+* Pruebas de UI: se automatizan los escenarios prioritarios que requieren comprobar interacciones y mensajes visibles. No se duplican mediante Espresso todas las validaciones que pueden verificarse más rápidamente con pruebas unitarias.
+* Accesibilidad: se combinan herramientas automáticas con revisión manual, porque las herramientas no detectan todos los problemas que puede experimentar una persona al utilizar la aplicación.
 
 ## 3.2 Cómo ejecutar los tests
 
@@ -154,8 +161,3 @@ Los estados indicados corresponden a los resultados documentados por el equipo. 
 * Fallos e incidencias documentados.
 * Pruebas pendientes identificadas para su seguimiento en los siguientes Sprints.
 
-## 8. Mantenimiento de la documentación
-
-Esta página se actualizará durante cada Sprint para reflejar nuevos casos, resultados de ejecución, cambios en las herramientas y evidencias generadas.
-
-La documentación complementa los Issues de GitHub, los reportes de Gradle y la especificación de requisitos de software de Nexus Digital.
