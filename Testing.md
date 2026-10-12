@@ -10,20 +10,7 @@
 
 
 
-<html><head></head><body><h1>Testing – Nexus Digital App Móvil</h1><h2>1. Objetivo</h2><p>Este documento describe la estrategia de pruebas de la aplicación móvil Nexus Digital, las herramientas utilizadas, los casos automatizados y los procedimientos necesarios para ejecutar los tests.</p><p>Durante el Sprint 2 se incorporaron pruebas unitarias locales, pruebas instrumentadas de interfaz de usuario y verificaciones de accesibilidad. Los resultados y las incidencias se registran mediante Issues de GitHub y evidencias de ejecución.</p><h2>2. Entorno de pruebas</h2><h3>Tecnologías y herramientas</h3><ul><li><p><strong>Aplicación:</strong> Android nativo desarrollado en Java.</p></li><li><p><strong>Entorno de desarrollo:</strong> Android Studio.</p></li><li><p><strong>JDK:</strong> versión 17.</p></li><li><p><strong>Pruebas unitarias:</strong> JUnit y Mockito, según el caso.</p></li><li><p><strong>Pruebas instrumentadas de interfaz:</strong> AndroidX Test y Espresso.</p></li><li><p><strong>Pruebas de integración de red:</strong> JUnit y MockWebServer.</p></li><li><p><strong>Accesibilidad:</strong> AccessibilityChecks y Accessibility Scanner.</p></li><li><p><strong>Control y seguimiento:</strong> GitHub, Issues y Pull Requests.</p></li></ul><h3>Requisitos previos</h3><ul><li><p>Tener instalado JDK 17 y configurado el entorno de Android Studio.</p></li><li><p>Disponer del Android SDK y de las herramientas de compilación requeridas por el proyecto.</p></li><li><p>Tener el proyecto abierto desde la carpeta raíz de la aplicación Android.</p></li><li><p>Para las pruebas unitarias locales, no es necesario iniciar un emulador ni conectar un dispositivo.</p></li><li><p>Para las pruebas instrumentadas, disponer de un emulador Android o un dispositivo físico con depuración USB habilitada.</p></li><li><p>Utilizar un dispositivo o emulador compatible con el <code inline="">minSdk</code> configurado en el proyecto. Actualmente, la aplicación tiene <code inline="">minSdk 24</code> (Android 7.0); se recomienda utilizar Android 11 (API 30) o una versión compatible posterior para reproducir el entorno de las pruebas registradas.</p></li></ul><h2>3. Cómo ejecutar los tests</h2><p>Los comandos deben ejecutarse desde la terminal, ubicándose en la carpeta raíz del proyecto Android, donde se encuentra el archivo <code inline="">gradlew</code>.</p><h3>3.1. Ejecutar pruebas unitarias locales</h3><p>En Windows, utilizando PowerShell o Git Bash:</p><pre><code class="language-bash">.\gradlew test
-</code></pre><p>En Linux o macOS:</p><pre><code class="language-bash">./gradlew test
-</code></pre><p>Este comando ejecuta las pruebas unitarias locales configuradas para el proyecto, sin necesidad de un dispositivo Android conectado.</p><h3>3.2. Ejecutar pruebas instrumentadas</h3><p>En Windows:</p><pre><code class="language-bash">.\gradlew connectedDebugAndroidTest
-</code></pre><p>En Linux o macOS:</p><pre><code class="language-bash">./gradlew connectedDebugAndroidTest
-</code></pre><p>Este comando ejecuta las pruebas instrumentadas de Android en un emulador iniciado o en un dispositivo físico conectado y reconocido por ADB.</p><p>Antes de ejecutarlo, verificar que el dispositivo esté disponible y que las opciones de desarrollador y la depuración USB estén habilitadas cuando corresponda.</p><h3>3.3. Consultar los reportes</h3><p>Después de la ejecución, los reportes HTML se generan normalmente en las siguientes ubicaciones:</p><ul><li><p>Pruebas unitarias: <code inline="">app/build/reports/tests/testDebugUnitTest/index.html</code></p></li><li><p>Pruebas instrumentadas: <code inline="">app/build/reports/androidTests/connected/index.html</code></p></li></ul><p>Las rutas pueden variar según la configuración de Gradle y las tareas ejecutadas. Si no se encuentra un reporte, revisar la salida de la terminal para comprobar si la tarea finalizó correctamente.</p><h2>4. Tipos de pruebas</h2>
-Tipo | Objetivo | Herramientas
--- | -- | --
-Unitarias locales | Verificar validaciones y lógica de negocio de manera aislada. | JUnit, Mockito
-Instrumentadas de UI | Verificar interacciones y respuestas visibles en la interfaz Android. | AndroidX Test, Espresso
-Integración de red | Verificar el comportamiento de los componentes que realizan solicitudes HTTP. | JUnit, MockWebServer
-Accesibilidad automatizada | Detectar posibles problemas de accesibilidad durante la interacción con la interfaz. | Espresso, AccessibilityChecks
-Accesibilidad manual | Revisar pantallas mediante análisis asistido. | Accessibility Scanner
-
-<h3>Evidencia de AUT-UI-01</h3><p>La prueba instrumentada de login se implementó mediante Espresso, <code inline="">ActivityScenarioRule</code> y los archivos <code inline="">LoginFlowTest.java</code> y <code inline="">LoginScreen.java</code>.</p><p>El escenario registrado comprueba que, al tocar el botón de ingreso con email y contraseña vacíos, la aplicación muestra el mensaje:</p><p><code inline="">Completá email y contraseña</code></p><p>En la ejecución documentada se informaron dos tests ejecutados y cero fallos en un dispositivo con Android 11. Las evidencias se encuentran asociadas al Issue #64.</p><h2>6. Registro de resultados e incidencias</h2><p>Para cada caso se debe registrar:</p><ul><li><p>Identificador del caso de prueba.</p></li><li><p>Requerimiento o historia de usuario relacionada.</p></li><li><p>Tipo de prueba y responsable.</p></li><li><p>Resultado esperado y resultado obtenido.</p></li><li><p>Estado: PASS, FAIL, BLOCKED o pendiente de ejecución.</p></li><li><p>Evidencia, reporte o captura correspondiente.</p></li><li><p>Issue asociado, cuando exista.</p></li></ul><p>Una prueba solo debe marcarse como aprobada cuando su ejecución haya finalizado y el resultado coincida con el esperado.</p><h2>7. Criterios de entrada y salida</h2><h3>Criterios de entrada</h3><ul><li><p>Proyecto disponible y compilable.</p></li><li><p>Dependencias de testing configuradas.</p></li><li><p>Casos de prueba identificados.</p></li><li><p>Emulador o dispositivo disponible para las pruebas instrumentadas.</p></li></ul><h3>Criterios de salida</h3><ul><li><p>Resultados registrados para las pruebas planificadas.</p></li><li><p>Evidencias disponibles cuando correspondan.</p></li><li><p>Fallos e incidencias documentados.</p></li><li><p>Pruebas pendientes identificadas para su seguimiento en los siguientes Sprints.</p></li></ul><h2>8. Mantenimiento de la documentación</h2><p>Esta página se actualizará durante cada Sprint para reflejar nuevos casos, resultados de ejecución, cambios en las herramientas y evidencias generadas.</p><p>La documentación complementa los Issues de GitHub, los reportes de Gradle y la especificación de requisitos de software de Nexus Digital.</p></body></html># Testing – Nexus Digital App Móvil
+### Testing – Nexus Digital App Móvil
 
 ## 1. Objetivo
 
@@ -51,13 +38,32 @@ Durante el Sprint 2 se incorporaron pruebas unitarias locales, pruebas instrumen
 * Tener el proyecto abierto desde la carpeta raíz de la aplicación Android.
 * Para las pruebas unitarias locales, no es necesario iniciar un emulador ni conectar un dispositivo.
 * Para las pruebas instrumentadas, disponer de un emulador Android o un dispositivo físico con depuración USB habilitada.
-* Utilizar un dispositivo o emulador compatible con el `minSdk` configurado en el proyecto. Actualmente, la aplicación tiene `minSdk 24` (Android 7.0); se recomienda utilizar Android 11 (API 30) o una versión compatible posterior para reproducir el entorno de las pruebas registradas.
+* Utilizar un dispositivo o emulador compatible con el `minSdk` configurado en el proyecto. Actualmente, la aplicación tiene `minSdk 24` (Android 8.0); se recomienda utilizar Android 11 (API 30) o una versión compatible posterior para reproducir el entorno de las pruebas registradas.
 
-## 3. Cómo ejecutar los tests
+<h2><span>3. Estrategia de automatización</span></h2><h3><span>3.1. Pirámide de pruebas</span></h3><p class="isSelectedEnd"><span>El proyecto utiliza una estrategia por capas. Se priorizan las pruebas unitarias por su rapidez y aislamiento, se complementan con pruebas de integración y se automatizan flujos seleccionados de la interfaz de usuario.</span></p><pre dir="ltr"><code dir="ltr"><span>                 /\
+                / UI \
+               /------\
+              / Integr.\
+             /----------\
+            / Unitarias  \
+           /--------------\
+
+Capa | Herramientas | Cantidad ejecutada | Estrategia
+-- | -- | -- | --
+Unitarias | JUnit, Mockito | [Completar] | Automatizar validaciones y lógica aislada.
+Integración | JUnit, MockWebServer | [Completar] | Automatizar interacciones HTTP y tratamiento de respuestas.
+UI instrumentada | Espresso, AndroidX Test | 2 tests informados en AUT-UI-01 | Automatizar los flujos prioritarios de interacción.
+Accesibilidad automatizada | Espresso AccessibilityChecks | [Completar] | Detectar posibles problemas durante las pruebas de interfaz.
+Accesibilidad manual asistida | Accessibility Scanner | 3 pantallas revisadas | Complementar las comprobaciones automáticas mediante inspección de pantallas.
+API con Newman | Newman, Postman | [Completar si corresponde] | Automatizar solicitudes a la API mediante colecciones, si están configuradas.
+
+## 3.1. Justificación de la automatización</span></h3><ul data-spread="false"><li><strong><span>Pruebas unitarias:</span></strong><span> se automatizan porque permiten detectar rápidamente errores en validaciones, reglas y lógica de negocio sin depender de la interfaz.</span></li><li><strong><span>Pruebas de integración:</span></strong><span> se automatizan para verificar la comunicación entre componentes y el comportamiento frente a respuestas HTTP, errores y problemas de conexión.</span></li><li><strong><span>Pruebas de UI:</span></strong><span> se automatizan los escenarios prioritarios que requieren comprobar interacciones y mensajes visibles. No se duplican mediante Espresso todas las validaciones que pueden verificarse más rápidamente con pruebas unitarias.</span></li><li><strong><span>Accesibilidad:</span></strong><span> se combinan herramientas automáticas con revisión manual, porque las herramientas no detectan todos los problemas que puede experimentar una persona al utilizar la aplicación.</span></li></ul>
+
+## 3.2 Cómo ejecutar los tests
 
 Los comandos deben ejecutarse desde la terminal, ubicándose en la carpeta raíz del proyecto Android, donde se encuentra el archivo `gradlew`.
 
-### 3.1. Ejecutar pruebas unitarias locales
+### 3.3. Ejecutar pruebas unitarias locales
 
 En Windows, utilizando PowerShell o Git Bash:
 
@@ -73,7 +79,7 @@ En Linux o macOS:
 
 Este comando ejecuta las pruebas unitarias locales configuradas para el proyecto, sin necesidad de un dispositivo Android conectado.
 
-### 3.2. Ejecutar pruebas instrumentadas
+### 3.4. Ejecutar pruebas instrumentadas
 
 En Windows:
 
@@ -91,7 +97,7 @@ Este comando ejecuta las pruebas instrumentadas de Android en un emulador inicia
 
 Antes de ejecutarlo, verificar que el dispositivo esté disponible y que las opciones de desarrollador y la depuración USB estén habilitadas cuando corresponda.
 
-### 3.3. Consultar los reportes
+### 3.5. Consultar los reportes
 
 Después de la ejecución, los reportes HTML se generan normalmente en las siguientes ubicaciones:
 
@@ -128,29 +134,9 @@ Los estados indicados corresponden a los resultados documentados por el equipo. 
 | [[#73](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/73)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/73)                                                                                                                                                         | Verificaciones automatizadas de accesibilidad.               | Instrumentada de UI | Augusto Andrés Raffaeli | Pendiente de confirmar   |
 | [[#70](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/70)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/70), [[#71](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/71)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/71), [[#72](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/72)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/72) | Análisis de accesibilidad de tres pantallas.                 | Manual asistida     | Griselda Leonor Aguirre | IMPLEMENTADO             |
 
-### Evidencia de AUT-UI-01
-
-La prueba instrumentada de login se implementó mediante Espresso, `ActivityScenarioRule` y los archivos `LoginFlowTest.java` y `LoginScreen.java`.
-
-El escenario registrado comprueba que, al tocar el botón de ingreso con email y contraseña vacíos, la aplicación muestra el mensaje:
-
-`Completá email y contraseña`
-
-En la ejecución documentada se informaron dos tests ejecutados y cero fallos en un dispositivo con Android 11. Las evidencias se encuentran asociadas al Issue #64.
 
 ## 6. Registro de resultados e incidencias
 
-Para cada caso se debe registrar:
-
-* Identificador del caso de prueba.
-* Requerimiento o historia de usuario relacionada.
-* Tipo de prueba y responsable.
-* Resultado esperado y resultado obtenido.
-* Estado: PASS, FAIL, BLOCKED o pendiente de ejecución.
-* Evidencia, reporte o captura correspondiente.
-* Issue asociado, cuando exista.
-
-Una prueba solo debe marcarse como aprobada cuando su ejecución haya finalizado y el resultado coincida con el esperado.
 
 ## 7. Criterios de entrada y salida
 
