@@ -142,22 +142,29 @@
 | 20/09    | Trabajar en las estimaciones de HU |Continuar en la ISSUE antes de realizar el consenso               | Ninguno |
 | 21/09    | Revisión del proyecto para el avance en el sprint  2 | Meet con el equipo para el consenso | coincidir en el debate (solucionado) |
 | 22/09    |  Consenso listo, revisión de la entrega "Evidencia 5" |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
-| 23/09    |  |  | |
-| 24/09    |                 |                |  |
-| 21/09    |  |  | |
-| 22/09    |                 |                |  |
-|  |  |  |  |  
-|  |  |  |  |   
-|  |  |  |  |
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  | 
-|  |  |  |  |    
+| 23/09    | Reunión de equipo para revisar avances del proyecto. | Ajustar detalles según lo conversado en la reunión. | Ninguno|
+| 24/09    |     Inicié el análisis de la navegabilidad según la división de tareas.            |      Comenzar con la implementación de los flujos de navegación.          | - |
+| 25/09    | Acordamos trabajar en ramas separadas para ordenar el repositorio. | Crear mi nueva rama y avanzar con la tarea asignada. |Ninguno |
+| 26/09    |    Continué trabajando en la configuración de la navegabilidad.             |   Revisar la lógica o consultar con el equipo para destrabar el problema.             | Dificultades técnicas con la implementación de la navegación. |
+| 27/09    | Avancé con la navegabilidad e identificamos nuevas HU (carrito y filtro). | Estimar las 4 nuevas historias de usuario en la Issue de Evidencia 5. |  Dificultades técnicas con la implementación de la navegación.|  
+| 28/09 | - | - | - |   
+| 29/09 |Intenté avanzar con la navegación, pero rompí el código por un error de versión local.  |  Reorganizar las ramas y pedir ayuda al equipo para restaurar el código.| Bloqueo técnico y pérdida de cambios locales al no subir a develop. |
+| 30/09 | Reporté el problema de código y navegación a mis compañeros. |  Sincronizar mi rama con el código corregido por Griselda Aguirre y Juan Alonso, y retomar mis tareas.|Ninguno (resuelto gracias al gran trabajo y esfuerzo de mis compañeros).  | 
+|  01/10|  Sincronicé mi trabajo con el equipo tras la corrección del código.|  Participar en la reunión grupal para mejorar la organización del trabajo.| Ninguno | 
+| 02/10 |  |  |  | 
+| 03/10 |  |  |  | 
+| 04/10 |  |  |  | 
+| 05/10 |  |  |  | 
+| 06/10 |  |  |  | 
+| 07/10 |  |  |  | 
+| 08/10 |  |  |  |    
+| 09/10 |  |  |  | 
+| 10/10 |  |  |  | 
+| 11/10 |  |  |  | 
+| 12/10 |  |  |  |
+| 13/10 |  |  |  |
+| 14/10 |  |  |  |
+ 
 
 
 
