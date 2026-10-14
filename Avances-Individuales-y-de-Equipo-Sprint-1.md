@@ -132,20 +132,32 @@
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
-| 13    | Inicie el proyecto                |analizar cada punto y requerimiento del proyecto  |ninguno  |
-| 14    |      ver  las tareas asignadas           |                |Clonar el repositorio, crear mi rama personal  |Pequeño problema con el mail
-| 15    |     Actualizar mi parte del README          |  Trabajar en Android studio y en la creacion de la Activity             |Ninguno  |
-| 16    |       Creacion de mi Activity           |      Continuar con los detalles de la activity          | Ninguno |
-| 17    |       Avance en el perfil de usuario y pantalla de contacto          |     Controlar el funcionamiento del codigo            |Android studio se relentizo  |
-| 18    |        guardar los cambios, commit y creación del Pull Request         |       esperar la revisión del PR, iniciar nueva tarea, corregir observaciones.         | Ninguno |
-| 19    |     Avancé en el curso de ciberseguridad y finalicé la capacitación            |    Analizar e identificar qué medidas de ciberseguridad aplicar en el proyecto            | Ninguno |
-| 20    | Trabajar en las estimaciones de HU |Continuar en la ISSUE antes de realizar el consenso               | Ninguno |
-| 21    | Revisión del proyecto para el avance en el sprint  2 | Meet con el equipo para el consenso | coincidir en el debate (solucionado) |
-| 22    |  Consenso listo, revisión de la entrega "Evidencia 5" |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
-| 23    |  |  | |
-| 24    |                 |                |  |
+| 13/09   | Inicie el proyecto                |analizar cada punto y requerimiento del proyecto  |ninguno  |
+| 14/09    |      ver  las tareas asignadas           |                |Clonar el repositorio, crear mi rama personal  |Pequeño problema con el mail
+| 15/09    |     Actualizar mi parte del README          |  Trabajar en Android studio y en la creacion de la Activity             |Ninguno  |
+| 16/09    |       Creacion de mi Activity           |      Continuar con los detalles de la activity          | Ninguno |
+| 17/09    |       Avance en el perfil de usuario y pantalla de contacto          |     Controlar el funcionamiento del codigo            |Android studio se relentizo  |
+| 18/09    |        guardar los cambios, commit y creación del Pull Request         |       esperar la revisión del PR, iniciar nueva tarea, corregir observaciones.         | Ninguno |
+| 19/09    |     Avancé en el curso de ciberseguridad y finalicé la capacitación            |    Analizar e identificar qué medidas de ciberseguridad aplicar en el proyecto            | Ninguno |
+| 20/09    | Trabajar en las estimaciones de HU |Continuar en la ISSUE antes de realizar el consenso               | Ninguno |
+| 21/09    | Revisión del proyecto para el avance en el sprint  2 | Meet con el equipo para el consenso | coincidir en el debate (solucionado) |
+| 22/09    |  Consenso listo, revisión de la entrega "Evidencia 5" |Trabajar en la navegabilidad de la app   |revisar problemas en el backend  |
+| 23/09    |  |  | |
+| 24/09    |                 |                |  |
 | 21/09    |  |  | |
 | 22/09    |                 |                |  |
+|  |  |  |  |  
+|  |  |  |  |   
+|  |  |  |  |
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  | 
+|  |  |  |  |    
 
 
 
