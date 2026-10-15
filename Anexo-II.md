@@ -51,9 +51,7 @@ Pantalla donde el usuario puede consultar su información personal.
 
 ### Video de navegabilidad
 
-* En el siguiente video se muestra la navegación de la aplicación entre las diferentes pantallas desarrolladas durante el Sprint 1.
-
-Video de navegabilidad:
-
+* En el siguiente video se muestra las diferentes funcionalidades de la aplicación entre las diferentes pantallas desarrolladas durante el Sprint 2.
+https://drive.google.com/file/d/1-UqFG84ApBHhBXm07iltmaf6i0g06G1O/view?usp=sharing
 
 * El video permite observar el funcionamiento de la navegación entre las Activities y el recorrido realizado dentro de la aplicación.
