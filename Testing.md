@@ -54,7 +54,7 @@ El proyecto utiliza una estrategia por capas. Se priorizan las pruebas unitarias
 
 Capa | Herramientas | Cantidad ejecutada | Estrategia
 -- | -- | -- | --
-Unitarias | JUnit, Mockito | mas de 20 test | Automatizar validaciones y lógica aislada.
+Unitarias | JUnit, Mockito | mas de 40 test | Automatizar validaciones y lógica aislada.
 Integración | JUnit, MockWebServer | 2 tests informados | Automatizar interacciones HTTP y tratamiento de respuestas.
 UI instrumentada | Espresso, AndroidX Test | 1 tests informados en AUT-UI-01 | Automatizar los flujos prioritarios de interacción.
 Accesibilidad automatizada | Espresso AccessibilityChecks | 2 tests informados | Detectar posibles problemas durante las pruebas de interfaz.
