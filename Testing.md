@@ -54,10 +54,10 @@ El proyecto utiliza una estrategia por capas. Se priorizan las pruebas unitarias
 
 Capa | Herramientas | Cantidad ejecutada | Estrategia
 -- | -- | -- | --
-Unitarias | JUnit, Mockito | [Completar] | Automatizar validaciones y lógica aislada.
-Integración | JUnit, MockWebServer | [Completar] | Automatizar interacciones HTTP y tratamiento de respuestas.
-UI instrumentada | Espresso, AndroidX Test | 2 tests informados en AUT-UI-01 | Automatizar los flujos prioritarios de interacción.
-Accesibilidad automatizada | Espresso AccessibilityChecks | [Completar] | Detectar posibles problemas durante las pruebas de interfaz.
+Unitarias | JUnit, Mockito | mas de 20 test | Automatizar validaciones y lógica aislada.
+Integración | JUnit, MockWebServer | 2 tests informados | Automatizar interacciones HTTP y tratamiento de respuestas.
+UI instrumentada | Espresso, AndroidX Test | 1 tests informados en AUT-UI-01 | Automatizar los flujos prioritarios de interacción.
+Accesibilidad automatizada | Espresso AccessibilityChecks | 2 tests informados | Detectar posibles problemas durante las pruebas de interfaz.
 Accesibilidad manual asistida | Accessibility Scanner | 3 pantallas revisadas | Complementar las comprobaciones automáticas mediante inspección de pantallas.
 
 ## 3.1. Justificación de la automatización
@@ -142,10 +142,9 @@ Los estados indicados corresponden a los resultados documentados por el equipo. 
 | [[#70](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/70)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/70), [[#71](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/71)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/71), [[#72](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/72)](https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/72) | Análisis de accesibilidad de tres pantallas.                 | Manual asistida     | Griselda Leonor Aguirre | PASS             |
 
 
-## 6. Registro de resultados e incidencias
 
 
-## 7. Criterios de entrada y salida
+## 6. Criterios de entrada y salida
 
 ### Criterios de entrada
 
