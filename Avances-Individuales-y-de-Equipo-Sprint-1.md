@@ -98,8 +98,10 @@
 08/10    | Planificación del buscador | Filtrado local, porque el profe indicó trabajar sin conexión; creé el ícono genérico de producto | Ninguno |
 09/10    | Ícono genérico de producto | Terminé el buscador local por nombre y descripción, la barra de búsqueda y la imagen genérica; 4 commits, merge de develop, push y PR | Ninguno |
 10/10    | Buscador subido y PR creado | Unificar botones (contacto y cerrar sesión), splash y perfil | Ninguno |
-11/10    | - | - | - |
-12/10    | - | - | - |
+11/10    | Subí el buscador y creé el PR | Unificar los botones (contacto y cerrar sesión), el splash y el perfil | Ninguno |
+12/10    | - | Ejecutar los tests de integración de red con MockWebServer (LoginRepositoryNetTest) | Ninguno |
+13/10    | Ejecuté los tests con MockWebServer: los 2 casos (200 y 500) pasaron. | Terminar la documentación de Ciberseguridad | Ninguno |
+14/10    | Actualicé las políticas de seguridad | Completar la planilla de Test Case | El emulador no me funciona bien en mi PC; debo solucionar eso para la evidencia de pantallas (CP-05 y CP-06) |
 
 
 ### Daily Scrum - Laura Molina
