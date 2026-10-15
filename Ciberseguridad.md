@@ -2,4 +2,4 @@
 ### Plan de seguridad del Proyecto Integrador
 [Documentación Ciberseguridad](https://docs.google.com/document/d/1UYf2BZ5IDyJDw9Xv7mvRudS_NAmflRAv/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true): Plan de seguridad del Proyecto Integrador Nexus Digital.
 
-[video](https://drive.google.com/file/d/1-UqFG84ApBHhBXm07iltmaf6i0g06G1O/view?usp=sharing): video de la elección, fundamentación y desarrollo de la autenticación y la autorización implementadas en el proyecto. 
+[Video](https://drive.google.com/file/d/1-UqFG84ApBHhBXm07iltmaf6i0g06G1O/view?usp=sharing): video de la elección, fundamentación y desarrollo de la autenticación y la autorización implementadas en el proyecto. 
