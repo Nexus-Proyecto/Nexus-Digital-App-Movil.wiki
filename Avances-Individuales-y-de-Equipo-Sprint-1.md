@@ -47,7 +47,7 @@
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo algún impedimento? |
 |-------|-----------------|----------------|---------------------------|
 | 09/09    | Consulte la organización del proyecto móvil.     | Clone el repositorio en mi maquina de forma local y cree mi rama | Ninguno |
-| 10/09    | Organice las tareas que tenia que realizar       | Hice lan instalaciones que me faltaban para poder trabajar con la parte movil               | Me costo la instalación, me guie con un video en YouTube y la guía del profesor |
+| 10/09    | Organice las tareas que tenia que realizar       | Hice las instalaciones que me faltaban para poder trabajar con la parte movil               | Me costo la instalación, me guie con un video en YouTube y la guía del profesor |
 | 11/09    |Comence a realizar el curso de cisco de ciberseguridad             |  Actualice mi README              | Ninguno |
 | 12/09   |  Comence con la actividad de Registro de Usuario               |  Aplique los cambios          | Tuve conflictos que pude solucionar aplicando viendo guias  |
 | 13/09    | Termine con la parte de Registro de usuario, comence con la de Validacion de registro   | Aplique los cambios y controle que todo funcione               | Ninguna  |
@@ -59,6 +59,29 @@
 | 19/09    |  |  | |
 | 20/09    |                 |                |  |
 | 21/09    |  | Meet para la discusión de las estimaciones de la Historias de Usuario. Tareas a completar del sprint 1 y organización del siguiente sprint. | Ninguno |
+| 22/09    | - | - | - |
+| 23/09    | - | Recibí la nueva asignación de tarea del equipo: me tocó proteger endpoins | Refresque conocimientos|
+| 24/09    | - | - | - |
+| 25/09    | - | - | - |
+| 26/09    | Recibí mi nueva tarea asignada | Edité mi comentario en la issue de planning poker para agregar la estimación de HU9 a HU13 | Ninguno |
+| 27/09    | - | - | - |
+| 28/09    | - | - | - |
+| 29/09    | - | - | - |
+| 30/09    | Estimé las 4 HU nuevas | Actualicé mi rama con los últimos cambios del equipo (carrito, búsqueda y filtro, splash) | Renombre mi rama al formato feature/apellido-nombre, tuve que ubicar para poder usar feature/juan-alonso |
+| 01/10    | - | - | - |
+| 02/10    | - | Completar mi Daily Scrum en la wiki | Ninguno |
+03/10    | - | - | - |
+04/10    | - | - | - |
+05/10    | - | - | - |
+06/10    | Hice merge a develop de pr de mis compañeros | Retome el curso se cisco | Ninguno |
+07/10    | - | - | - |
+08/10    | - | - | - |
+09/10    | - | Temine con el curso se cisco| Ninguno |
+10/10    | - | Ejecute el test testEmailValido_retornaVerdadero() 16/16 tests pasaron con éxito en Android Studio con JUnit (validando formato estándar, subdominios, alias y rechazo de valores null  | Ninguno |
+11/10    | Subí el PR con los cambios hechos del test | - | Ninguno |
+12/10    | - | Hice merge a develop de PR de mis compañeros  | Ninguno |
+13/10    | - | - | -|
+14/10    | - | Realizamos video en el q explicamos el funcionamiento de la app | Ninguno |
 
 
 
