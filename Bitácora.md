@@ -13,6 +13,7 @@
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
 * [Captura de pantalla de Projects](https://drive.google.com/file/d/1P0I37QCpHUDz0XQsf488ikj_3yK4Ff0v/view?usp=sharing)
 * [Actualización en GitHub Projects:](https://drive.google.com/file/d/1CfjQ3Kwz5vtrBvjVXXgAdKdGxZ-VrAYV/view?usp=sharing)
+
 | [Video de Funcionalidades](https://drive.google.com/file/d/18gnJZlmdBUVXGpsA9yHPK_AiOX9njtQc/view?usp=sharing)          | Video demostración de Funcionalidades y Activities        |
 
 | [Video de Navegabilidad](https://drive.google.com/file/d/1-UqFG84ApBHhBXm07iltmaf6i0g06G1O/view?usp=sharing)          | Video de navegabilidad entre Activities        |
