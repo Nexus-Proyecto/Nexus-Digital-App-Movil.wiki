@@ -1,4 +1,4 @@
-#### Aquí se recopilan las anotaciones, reuniones, acuerdos, decisiones, avances, evidencias y documentos colaborativos generados durante el desarrollo del Sprint 1.
+#### Aquí se recopilan las anotaciones, reuniones, acuerdos, decisiones, avances, evidencias y documentos colaborativos generados durante el desarrollo del Sprint 1 y 2.
 
 
 ### Participantes:
@@ -13,6 +13,8 @@
 * ISSUES: Planning Poker - Evidencia 5 - Sprint 1: https://github.com/Nexus-Proyecto/Nexus-Digital-App-Movil/issues/26
 * [Captura de pantalla de Projects](https://drive.google.com/file/d/1P0I37QCpHUDz0XQsf488ikj_3yK4Ff0v/view?usp=sharing)
 * [Actualización en GitHub Projects:](https://drive.google.com/file/d/1CfjQ3Kwz5vtrBvjVXXgAdKdGxZ-VrAYV/view?usp=sharing)
+| [Video de Funcionalidades](https://drive.google.com/file/d/18gnJZlmdBUVXGpsA9yHPK_AiOX9njtQc/view?usp=sharing)          | Video demostración de Funcionalidades y Activities        |
+| [Video de Navegabilidad](https://drive.google.com/file/d/1-UqFG84ApBHhBXm07iltmaf6i0g06G1O/view?usp=sharing)          | Video de navegabilidad entre Activities        |
 
 
 ### Votaciones individuales:
@@ -44,6 +46,7 @@ Se acordó el siguiente reparto de tareas:
 * Drive de trabajo y distribución de tareas de proyecto de ABP Nexus Digital: https://docs.google.com/document/d/1BlKQp_mmywXlsXCOWGcQqXDcKfE3Ho54/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
 
 * Evidencia Evaluativa 5 - Proyecto Integrador ll: https://docs.google.com/document/d/1PTdIaTdBGUtPTeHJ_9AjTgk-EPPz59Oj/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true
+
 
 
 
