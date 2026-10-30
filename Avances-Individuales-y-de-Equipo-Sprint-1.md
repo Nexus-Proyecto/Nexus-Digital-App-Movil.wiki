@@ -190,19 +190,19 @@
 | 29/09 |Intenté avanzar con la navegación, pero rompí el código por un error de versión local.  |  Reorganizar las ramas y pedir ayuda al equipo para restaurar el código.| Bloqueo técnico y pérdida de cambios locales al no subir a develop. |
 | 30/09 | Reporté el problema de código y navegación a mis compañeros. |  Sincronizar mi rama con el código corregido por Griselda Aguirre y Juan Alonso, y retomar mis tareas.|Ninguno (resuelto gracias al gran trabajo y esfuerzo de mis compañeros).  | 
 |  01/10|  Sincronicé mi trabajo con el equipo tras la corrección del código.|  Participar en la reunión grupal para mejorar la organización del trabajo.| Ninguno | 
-| 02/10 |  |  |  | 
-| 03/10 |  |  |  | 
-| 04/10 |  |  |  | 
-| 05/10 |  |  |  | 
-| 06/10 |  |  |  | 
-| 07/10 |  |  |  | 
-| 08/10 |  |  |  |    
-| 09/10 |  |  |  | 
-| 10/10 |  |  |  | 
-| 11/10 |  |  |  | 
-| 12/10 |  |  |  |
-| 13/10 |  |  |  |
-| 14/10 |  |  |  |
+| 02/10 |  Recibimos la nota y la devolución del Sprint 1 de la app móvil.|  Analizar en detalle las observaciones y notas de la devolución del sprint para planificar las correcciones.| Ninguno | 
+| 03/10 | Recibimos la nota y la devolución del Sprint 1 de la app móvil. | Comenzar a trabajar en los aspectos de ciberseguridad requeridos para el proyecto. | Ninguno | 
+| 04/10 | Comenzar a trabajar en los aspectos de ciberseguridad requeridos para el proyecto. | Agregar logs de seguridad para el registro de intentos de login fallidos. |  Ninguno| 
+| 05/10 | Agregar logs de seguridad para el registro de intentos de login fallidos. | Resolver conflictos en mi ordenador (PC) y ajustar las configuraciones de mail. | Configuracion en mi ordenador(Resuelto) | 
+| 06/10 | Resolver conflictos en mi ordenador (PC) y ajustar las configuraciones de mail. | Comenzar con las tareas y configuraciones correspondientes al módulo de testing. |  Ninguno| 
+| 07/10 | Comenzar con las tareas y configuraciones correspondientes al módulo de testing. | Revisar la "Planilla de Test Case" para las pruebas. | Ninguno | 
+| 08/10 | Revisé la "Planilla de Test Case" para las pruebas. | Modificar la planilla y realizar la separación por módulos. | Ninguno |    
+| 09/10 | Modificar la planilla y realizar la separación por módulos. | Realizar una reunión (Meet) con el equipo para organizar el trabajo y coordinar las actividades de testing. |  Ninguno| 
+| 10/10 | Realicé reunión (Meet) con el equipo para coordinar el trabajo y actividades de testing. |Testear 9 casos, utilizando las herramientas y tipos de testing correspondientes.  | Ninguno | 
+| 11/10 | Testeé 9 casos utilizando las herramientas y tipos de testing correspondientes. |  Realizar pruebas de testing: test unitario para el validador de datos mal formados en el login.| Ninguno | 
+| 12/10 |Realicé pruebas de testing: test unitario para el validador de datos mal formados en el login.  | Ejecutar testeo con chequeos automáticos de accesibilidad en el flujo de login. | Conflicto |
+| 13/10 |  Ejecuté testeo con chequeos automáticos de accesibilidad en el flujo de login.| Conflicto resuelto. Subir a las planillas las capturas de los reportes de testing. | Ninguno |
+| 14/10 | Conflicto resuelto. Subí a las planillas las capturas de los reportes de testing. | Grabación del video final del equipo, última Daily para crear el video de presentación de la app finalizada y entrega del último Sprint. | Ninguno |
  
 
 
