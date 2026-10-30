@@ -1,5 +1,5 @@
 #### Aquí se recopilan las anotaciones, reuniones, acuerdos, decisiones, avances, evidencias y documentos colaborativos generados durante el desarrollo del Sprint 1 y 2.
-
+| [Póster ABP Proyecto Integrador II](https://drive.google.com/file/d/1B9SOY9us8h4w80mqtbyZCBTOhP7RlP6L/view?usp=sharing)          | Póster ABP Proyecto Integrador II       |
 
 ### Participantes:
 * Griselda Leonor Aguirre(Scrum Master/Developer), 
